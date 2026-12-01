@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>冬季音乐会项目 · Winter Concert Project</title>
+<meta name="description" content="两个静态站点：查理和巧克力工厂剧情时间线，以及 Wonka's Winter Factory Concert 金色门票。">
+<style>
+  :root {
+    --bg: #0d0b12;
+    --card: #17131f;
+    --line: #2c2438;
+    --gold: #d9b26a;
+    --text: #efe9f4;
+    --muted: #a495b5;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; }
+  body {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: clamp(20px, 6vw, 64px);
+    background:
+      radial-gradient(120% 80% at 50% 0%, #1d1530 0%, rgba(13, 11, 18, 0) 62%),
+      var(--bg);
+    color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+  main { width: 100%; max-width: 860px; }
+  header { text-align: center; margin-bottom: clamp(24px, 5vw, 44px); }
+  .eyebrow {
+    font-size: 12px;
+    letter-spacing: .28em;
+    text-transform: uppercase;
+    color: var(--muted);
+    margin: 0 0 14px;
+  }
+  h1 {
+    margin: 0;
+    font-size: clamp(24px, 5.2vw, 38px);
+    font-weight: 600;
+    letter-spacing: .02em;
+  }
+  h1 span { display: block; color: var(--gold); font-size: .62em; letter-spacing: .12em; margin-top: 10px; }
+  .cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 16px;
+  }
+  a.card {
+    display: block;
+    padding: 26px 24px;
+    border: 1px solid var(--line);
+    border-radius: 16px;
+    background: linear-gradient(160deg, #1b1626 0%, #141019 100%);
+    color: inherit;
+    text-decoration: none;
+    transition: border-color .18s ease, transform .18s ease;
+  }
+  a.card:hover, a.card:focus-visible {
+    border-color: var(--gold);
+    transform: translateY(-2px);
+    outline: none;
+  }
+  .card .tag {
+    font-size: 11px;
+    letter-spacing: .2em;
+    text-transform: uppercase;
+    color: var(--gold);
+  }
+  .card h2 { margin: 10px 0 8px; font-size: 19px; font-weight: 600; }
+  .card p { margin: 0; font-size: 13.5px; line-height: 1.75; color: var(--muted); }
+  .card .go { display: inline-block; margin-top: 16px; font-size: 13px; color: var(--gold); }
+  footer {
+    margin-top: clamp(24px, 5vw, 40px);
+    font-size: 12px;
+    line-height: 1.9;
+    color: #7e6f8f;
+    text-align: center;
+  }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <p class="eyebrow">Winter Concert · 2026</p>
+    <h1>冬季音乐会项目<span>Winter Concert Project</span></h1>
+  </header>
+
+  <div class="cards">
+    <a class="card" href="./01-plot-site/">
+      <span class="tag">Site 01 · 剧情</span>
+      <h2>查理和巧克力工厂 · 剧情时间线</h2>
+      <p>2005 年影片的 17 个剧情节点、9 位角色登场，可点剧照看场景说明，中英双语切换。</p>
+      <span class="go">打开剧情站 →</span>
+    </a>
+
+    <a class="card" href="./02-concert-site/">
+      <span class="tag">Site 02 · 音乐会</span>
+      <h2>Wonka's Winter Factory Concert</h2>
+      <p>输入名字，一键生成并下载属于你的金色门票；座位与通行码由姓名计算，中英双语切换。</p>
+      <span class="go">打开票站 →</span>
+    </a>
+  </div>
+
+  <footer>
+    两个站点均为纯静态页面，全部在浏览器里运行。<br>
+    剧情站为影迷向学习作品，与华纳兄弟及相关权利人无关联；影片与角色形象版权归其所有。
+  </footer>
+</main>
+</body>
+</html>

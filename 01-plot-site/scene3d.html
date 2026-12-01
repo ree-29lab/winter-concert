@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>3D 场景</title>
+  <style>
+    :root {
+      --gold: #e9b949;
+      --gold-soft: #f2d38a;
+      --cream: #f7ecd8;
+      --bg: #0b0612;
+      --font-display: "Songti SC", "STSong", "SimSun", serif;
+      --font-body: "PingFang SC", "Hiragino Sans GB", -apple-system, sans-serif;
+    }
+    * { box-sizing: border-box; }
+    html, body { height: 100%; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--cream);
+      font-family: var(--font-body);
+      overflow: hidden;
+    }
+    #scene3d {
+      position: fixed;
+      inset: 0;
+      width: 100vw;
+      height: 100vh;
+      display: block;
+      cursor: grab;
+    }
+    #scene3d:active { cursor: grabbing; }
+
+    .topbar {
+      position: fixed;
+      top: 0; left: 0; right: 0;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      padding: 16px 22px;
+      z-index: 10;
+      background: linear-gradient(180deg, rgba(11, 6, 18, 0.85), transparent);
+    }
+    .top-actions { display: flex; gap: 10px; }
+    .topbar a,
+    .topbar button {
+      appearance: none;
+      border: 1px dashed rgba(233, 185, 73, 0.45);
+      background: rgba(20, 10, 8, 0.55);
+      color: var(--gold-soft);
+      border-radius: 999px;
+      padding: 8px 18px;
+      font-size: 13px;
+      letter-spacing: 0.08em;
+      cursor: pointer;
+      text-decoration: none;
+      font-family: inherit;
+      transition: background 0.2s ease;
+    }
+    .topbar a:hover,
+    .topbar button:hover { background: rgba(233, 185, 73, 0.16); }
+
+    .title-block { text-align: center; flex: 1; }
+    .title-block h1 {
+      margin: 0;
+      font-family: var(--font-display);
+      font-size: clamp(18px, 2.4vw, 26px);
+      letter-spacing: 0.1em;
+      color: var(--gold-soft);
+      text-shadow: 0 0 30px rgba(233, 185, 73, 0.25);
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+    .title-block p {
+      margin: 4px 0 0;
+      font-size: 12px;
+      letter-spacing: 0.12em;
+      color: rgba(247, 236, 216, 0.55);
+    }
+
+    .stations {
+      position: fixed;
+      left: 50%;
+      bottom: 72px;
+      transform: translateX(-50%);
+      z-index: 8;
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+      justify-content: center;
+      padding: 8px 12px;
+      border-radius: 999px;
+      border: 1px dashed rgba(233, 185, 73, 0.4);
+      background: rgba(20, 10, 8, 0.62);
+      backdrop-filter: blur(3px);
+    }
+    .stations[hidden] { display: none; }
+    .stations button {
+      appearance: none;
+      border: 1px solid rgba(233, 185, 73, 0.35);
+      background: transparent;
+      color: #f2d38a;
+      border-radius: 999px;
+      padding: 6px 14px;
+      font-size: 12.5px;
+      cursor: pointer;
+      font-family: inherit;
+      letter-spacing: 0.06em;
+    }
+    .stations button:hover { background: rgba(233, 185, 73, 0.15); }
+    .stations button.active { background: rgba(233, 185, 73, 0.3); border-color: #e9b949; color: #fff3d6; }
+    .tour { bottom: 126px; z-index: 9; }
+    .tour button { font-size: 12px; padding: 6px 11px; }
+    .tour .tour-auto { border-style: dashed; color: #ffe9b8; }
+    .tour .tour-auto.active { background: rgba(233, 185, 73, 0.42); border-color: #e9b949; color: #fff7e2; }
+    #hint {
+      position: fixed;
+      left: 50%;
+      bottom: 22px;
+      transform: translateX(-50%);
+      z-index: 6;
+      font-size: 12px;
+      letter-spacing: 0.14em;
+      color: rgba(247, 236, 216, 0.45);
+      pointer-events: none;
+      white-space: nowrap;
+    }
+
+    @media (max-width: 760px) {
+      .title-block p { display: none; }
+  
+    .stations {
+      position: fixed;
+      left: 50%;
+      bottom: 72px;
+      transform: translateX(-50%);
+      z-index: 8;
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+      justify-content: center;
+      padding: 8px 12px;
+      border-radius: 999px;
+      border: 1px dashed rgba(233, 185, 73, 0.4);
+      background: rgba(20, 10, 8, 0.62);
+      backdrop-filter: blur(3px);
+    }
+    .stations[hidden] { display: none; }
+    .stations button {
+      appearance: none;
+      border: 1px solid rgba(233, 185, 73, 0.35);
+      background: transparent;
+      color: #f2d38a;
+      border-radius: 999px;
+      padding: 6px 14px;
+      font-size: 12.5px;
+      cursor: pointer;
+      font-family: inherit;
+      letter-spacing: 0.06em;
+    }
+    .stations button:hover { background: rgba(233, 185, 73, 0.15); }
+    .stations button.active { background: rgba(233, 185, 73, 0.3); border-color: #e9b949; color: #fff3d6; }
+    #hint { font-size: 11px; }
+    .tour { bottom: 118px; }
+    .tour button { font-size: 11.5px; padding: 5px 9px; }
+    }
+  </style>
+</head>
+<body>
+  <canvas id="scene3d"></canvas>
+  <div class="topbar">
+    <a id="backLink" href="index.html">← 返回时间线</a>
+    <div class="title-block">
+      <h1 id="sceneTitle">3D 场景</h1>
+      <p id="sceneSub"></p>
+    </div>
+    <div class="top-actions">
+      <button id="btnInside" type="button">🏠 进屋模式</button>
+      <button id="btnFactory" type="button">🍫 工厂模式</button>
+      <button id="langToggle" type="button">EN</button>
+    </div>
+  </div>
+  <div id="stations" class="stations" hidden>
+    <button data-st="choco" type="button">房间 1</button>
+    <button data-st="invent" type="button">房间 2</button>
+    <button data-st="nut" type="button">房间 3</button>
+    <button data-st="tv" type="button">房间 4</button>
+  </div>
+  <div id="tour" class="stations tour"></div>
+  <p id="hint"></p>
+
+  <script src="js/lib/three.min.js"></script>
+  <script src="js/lib/OrbitControls.js"></script>
+  <script src="js/scene3d.js"></script>
+</body>
+</html>
