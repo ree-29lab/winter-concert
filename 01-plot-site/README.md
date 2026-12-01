@@ -89,7 +89,7 @@ charlie-chocolate-factory/
 - 剧情站：`https://ree-29lab.github.io/winter-concert/01-plot-site/`
 - 导航页：`https://ree-29lab.github.io/winter-concert/`
 
-本机预览不受影响：双击 `START-Mac.command`，或在本目录 `python3 -m http.server`。
+本机预览不受影响：双击项目根目录 `启动/启动剧情站.command`，或在本目录 `python3 -m http.server`。
 
 ## 3D 场景（2026-10-19 起已下线）
 

@@ -92,12 +92,17 @@ function stableUrl(port) {
   return `http://${name}:${port}/`;
 }
 
-// 终端字符格不是正方，二维码会有约一成竖向拉伸；存一张像素精确的 PNG 兜底
+// 终端字符格不是正方，二维码会有约一成竖向拉伸；存一张像素精确的 PNG 兜底。
+// 统一存到项目根的 二维码/ 目录，按「局域网 / 临时隧道 + 站点名」命名。
+const QR_DIR = path.join(__dirname, "..", "二维码");
+const SITE_SHORT = /plot/i.test(path.basename(ROOT)) ? "剧情站" : "票站";
+
 function saveQrPng(text, fileName) {
   const qr = qrModule();
   if (!qr) return null;
   try {
-    const file = path.join(__dirname, "..", fileName);
+    fs.mkdirSync(QR_DIR, { recursive: true });
+    const file = path.join(QR_DIR, fileName);
     fs.writeFileSync(file, qr.toPng(text, 12));
     return file;
   } catch (err) {
@@ -180,7 +185,7 @@ function startTunnel(port) {
       console.log("");
       console.log(qrTerminal(url));
       console.log("");
-      const png = saveQrPng(url, `公开访问-${port}.png`);
+      const png = saveQrPng(url, `临时隧道-${SITE_SHORT}.png`);
       if (png) console.log("  二维码图片：  " + png);
       console.log("");
       console.log("  关掉这个窗口地址就失效；下次启动会换成新地址。");
@@ -244,7 +249,7 @@ function start(port, tries) {
         console.log("  ↓ 手机扫这个（和电脑连同一个 Wi-Fi）");
         console.log(qrTerminal(phoneUrl));
         console.log("");
-        const main = saveQrPng(phoneUrl, `手机上打开-${port}.png`);
+        const main = saveQrPng(phoneUrl, `局域网-${SITE_SHORT}.png`);
         if (main) {
           console.log("  扫不动就双击这张清晰版：");
           console.log("  " + main);

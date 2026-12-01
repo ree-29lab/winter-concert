@@ -17,12 +17,12 @@ Charlie and the Chocolate Factory — plot timeline site + submission document
 怎么打开网站
 ------------
 
-Mac：     双击 START-Mac.command
+Mac：     双击上一级目录的 启动/启动剧情站.command
           （首次若提示「身份不明的开发者」，右键点它 → 打开 → 再确认一次）
 
-Windows： 双击 START-Windows.bat
+Windows： 双击上一级目录的 启动/启动剧情站.bat
 
-浏览器会自动打开 http://127.0.0.1:8899/ ，这台电脑就是网站的主机。
+浏览器会自动打开 http://127.0.0.1:8900/ ，这台电脑就是网站的主机。
 关掉那个黑色的命令行窗口，网站就停止。
 
 没有 Node.js 也没有 Python 的电脑，脚本会直接用浏览器打开 index.html，

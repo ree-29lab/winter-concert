@@ -11,12 +11,16 @@
 
 ## 本地运行
 
-双击对应目录里的启动脚本：
+进入任一站点目录，起一个静态服务即可：
 
-- macOS：`START-Mac.command`
-- Windows：`START-Windows.bat`
+```bash
+cd 01-plot-site && node server.cjs      # 或 python3 server.py
+cd 02-concert-site && node server.cjs
+```
 
-脚本会起一个本地静态服务并在浏览器里打开站点。没有 Node.js 或 Python 时，直接双击 `index.html` 也能看，只是没有本地服务器。
+也可以直接双击该目录下的 `index.html` —— 页面功能完整，只是没有本地服务（手机无法扫码访问）。
+
+仓库里不含启动脚本：它们和二维码、使用文档一起放在项目主目录的 `启动/`、`二维码/`、`文档/` 里。
 
 ## 目录
 

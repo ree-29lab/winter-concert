@@ -20,11 +20,11 @@ Mac 或 Windows 电脑上，双击启动脚本，那台电脑就成了这台网�
 怎么打开
 --------
 
-Mac：     双击「START-Mac.command」
+Mac：     双击项目根目录的「启动/启动票站.command」
           （第一次双击若提示「无法打开，因为来自身份不明的开发者」，
            右键点它 → 选「打开」→ 再点「打开」）
 
-Windows： 双击「START-Windows.bat」
+Windows： 双击项目根目录的「启动/启动票站.bat」
 
 浏览器会自动打开 http://127.0.0.1:8899/
 没有自动打开的话，手动在浏览器里输入这个地址即可。
@@ -87,6 +87,6 @@ js/data.js          演出信息 ← 需要你改的就是这个
 js/app.js           页内逻辑 + 门票图片绘制与下载
 server.cjs          Node 版本地服务器
 server.py           Python 版本地服务器（没有 Node 时用）
-START-Mac.command     Mac 启动脚本
-START-Windows.bat     Windows 启动脚本
 README.txt           本文件
+
+启动脚本不在这里，统一放在上一级目录的 启动/ 里。

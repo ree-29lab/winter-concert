@@ -99,7 +99,7 @@ The site is fully static and served by GitHub Pages; no server is required.
 - Plot site: `https://ree-29lab.github.io/winter-concert/01-plot-site/`
 - Hub page: `https://ree-29lab.github.io/winter-concert/`
 
-Local preview is unaffected: double-click `START-Mac.command`, or run `python3 -m http.server` here.
+Local preview is unaffected: double-click `启动/启动剧情站.command` in the project root, or run `python3 -m http.server` here.
 
 
 ## 3D scene (offline since 19 October 2026)
