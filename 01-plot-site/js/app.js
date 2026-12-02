@@ -44,7 +44,7 @@
       ? u.title + " · 剧情时间线"
       : u.title + " · Story Timeline";
 
-    $("#brand").textContent = "2005 · TIM BURTON";
+    $("#brand").textContent = "2026 Arts and Design Department";
     $("#heroTag").textContent = u.heroTag;
     $("#heroTitle").textContent = u.title;
     $("#heroSub").textContent = u.subtitle;
