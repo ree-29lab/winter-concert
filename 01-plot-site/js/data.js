@@ -69,8 +69,6 @@ window.CCTF = {
     {
       "id": "n01",
       "no": "01",
-      "actZh": "第一幕 · 序幕",
-      "actEn": "Act I · Prologue",
       "titleZh": "被禁糖的童年",
       "titleEn": "A Childhood Without Sweets",
       "textZh": "小威利·旺卡是牙医威尔伯的儿子：父亲禁止他吃糖，逼他整天戴牙套。压抑的童年，在他心里埋下了一个念头——总有一天，要造出全世界的糖果。",
@@ -98,8 +96,6 @@ window.CCTF = {
     {
       "id": "n02",
       "no": "02",
-      "actZh": "第一幕 · 序幕",
-      "actEn": "Act I · Prologue",
       "titleZh": "十五年闭门的旺卡工厂",
       "titleEn": "Fifteen Years Behind Closed Gates",
       "textZh": "旺卡巧克力工厂由旺卡一人掌管，是全世界最大的巧克力工厂；可十五年前工厂大门紧锁，再没有任何工人进出，只有浓郁的巧克力香从墙内飘出。旺卡牌巧克力依旧销往世界各地。",
@@ -127,8 +123,6 @@ window.CCTF = {
     {
       "id": "n03",
       "no": "03",
-      "actZh": "第一幕 · 序幕",
-      "actEn": "Act I · Prologue",
       "titleZh": "卷心菜汤里的一家人",
       "titleEn": "Cabbage Soup and a Close-Knit Family",
       "textZh": "查理·巴克特与父母、四位祖父母共七口人挤在一栋摇摇欲坠的小木屋里，每晚的晚餐都是卷心菜汤；但一家人互相扶持，其乐融融。从他们家的窗口，正对着那座神秘的旺卡工厂。",
@@ -156,8 +150,6 @@ window.CCTF = {
     {
       "id": "n04",
       "no": "04",
-      "actZh": "第二幕 · 金券热潮",
-      "actEn": "Act II · The Golden Tickets",
       "titleZh": "五张金券的告示",
       "titleEn": "Five Golden Tickets",
       "textZh": "旺卡宣布：五张金券藏在旺卡巧克力的包装纸里，抢到的五个孩子可以参观工厂，还能得到够吃一辈子的糖果。全世界立刻陷入购买狂潮，媒体争相报道。",
@@ -185,8 +177,6 @@ window.CCTF = {
     {
       "id": "n05",
       "no": "05",
-      "actZh": "第二幕 · 金券热潮",
-      "actEn": "Act II · The Golden Tickets",
       "titleZh": "第一张金券 · 奥古斯特斯",
       "titleEn": "First Ticket: Augustus Gloop",
       "textZh": "第一张金券来自德国肉店老板的儿子奥古斯特斯·格卢普——一个贪吃到每天零食不断的胖男孩。他在狂吃巧克力时意外吃出了金券，被媒体簇拥着进了城。",
@@ -214,8 +204,6 @@ window.CCTF = {
     {
       "id": "n06",
       "no": "06",
-      "actZh": "第二幕 · 金券热潮",
-      "actEn": "Act II · The Golden Tickets",
       "titleZh": "第二张金券 · 薇露卡",
       "titleEn": "Second Ticket: Veruca Salt",
       "textZh": "英国富商之女薇露卡·索尔特想要金券，父亲就发动自家工厂的工人日夜不停地拆巧克力，直到帮她拆出一张。被惯坏的骄纵，让一切都顺理成章。",
@@ -243,8 +231,6 @@ window.CCTF = {
     {
       "id": "n07",
       "no": "07",
-      "actZh": "第二幕 · 金券热潮",
-      "actEn": "Act II · The Golden Tickets",
       "titleZh": "第三张金券 · 紫罗兰",
       "titleEn": "Third Ticket: Violet Beauregarde",
       "textZh": "来自亚特兰大的紫罗兰是嚼口香糖世界纪录保持者（一块嚼了三个月），也是空手道冠军。记者会上她一边嚼着口香糖，一边宣布金券非她莫属——而金券真的在她手里。",
@@ -272,8 +258,6 @@ window.CCTF = {
     {
       "id": "n08",
       "no": "08",
-      "actZh": "第二幕 · 金券热潮",
-      "actEn": "Act II · The Golden Tickets",
       "titleZh": "第四张金券 · 迈克",
       "titleEn": "Fourth Ticket: Mike Teavee",
       "textZh": "电玩迷迈克·蒂维对巧克力毫无兴趣，却精确算出了金券可能出现的时间与地点，算准一次就出手，一次就拿到了金券。",
@@ -301,8 +285,6 @@ window.CCTF = {
     {
       "id": "n09",
       "no": "09",
-      "actZh": "第二幕 · 金券热潮",
-      "actEn": "Act II · The Golden Tickets",
       "titleZh": "第五张金券 · 查理",
       "titleEn": "Fifth Ticket: Charlie Bucket",
       "textZh": "前四张金券都有了主人。查理在雪地里捡到一张被半埋的纸币，跑去最近的商店买了一块旺卡巧克力——拆开包装，里面躺着最后一张金券！约瑟夫爷爷从病床上跳下来，穿着睡衣跳起了胜利舞。",
@@ -330,8 +312,6 @@ window.CCTF = {
     {
       "id": "n10",
       "no": "10",
-      "actZh": "第三幕 · 工厂奇遇",
-      "actEn": "Act III · Inside the Factory",
       "titleZh": "走进旺卡的工厂",
       "titleEn": "Entering Wonka's World",
       "textZh": "五个孩子与陪同的家人走进工厂：巧克力瀑布飞流直下，棕色巧克力河上漂着龙头船，糖果草地上长满糖果，牛奶糖满山遍野；而厂里的工人，是从蛮荒丛林来的奥帕·伦帕人。查理由约瑟夫爷爷陪同。",
@@ -359,8 +339,6 @@ window.CCTF = {
     {
       "id": "n11",
       "no": "11",
-      "actZh": "第三幕 · 工厂奇遇",
-      "actEn": "Act III · Inside the Factory",
       "titleZh": "巧克力河 · 奥古斯特斯出局",
       "titleEn": "Augustus Falls in the River",
       "textZh": "在巧克力河边，奥古斯特斯忍不住俯身偷喝河里的巧克力，整个人栽进河里，被巨大的玻璃吸管吸走、送进了加工车间。第一个孩子出局。",
@@ -388,8 +366,6 @@ window.CCTF = {
     {
       "id": "n12",
       "no": "12",
-      "actZh": "第三幕 · 工厂奇遇",
-      "actEn": "Act III · Inside the Factory",
       "titleZh": "口香糖房 · 紫罗兰变身",
       "titleEn": "Violet Becomes a Blueberry",
       "textZh": "旺卡演示一种还没调试好的「三餐口香糖」，紫罗兰抢来尝了一口——嘴里尝到烤牛肉、烤土豆与蓝莓派的味道后，她的皮肤变蓝、身体迅速膨胀，变成了一颗巨大的蓝莓。",
@@ -417,8 +393,6 @@ window.CCTF = {
     {
       "id": "n13",
       "no": "13",
-      "actZh": "第三幕 · 工厂奇遇",
-      "actEn": "Act III · Inside the Factory",
       "titleZh": "坚果房 · 薇露卡坠落",
       "titleEn": "Veruca and the Squirrels",
       "textZh": "坚果房里，松鼠们正在分拣坚果。薇露卡看中了一只会表演的松鼠，不顾旺卡警告冲进分拣线想抓它，被松鼠们合力推下垃圾滑道，成了被当作「坏坚果」扔掉的第三个出局者。",
@@ -446,8 +420,6 @@ window.CCTF = {
     {
       "id": "n14",
       "no": "14",
-      "actZh": "第三幕 · 工厂奇遇",
-      "actEn": "Act III · Inside the Factory",
       "titleZh": "电视房 · 迈克变小",
       "titleEn": "Mike Shrinks in the TV Room",
       "textZh": "旺卡用电视传送巧克力，迈克偏要自己钻进传送装置，把自己变成了电视信号里的微粒。虽然最终被「拉」了出来，但身体只剩一点点大，还得靠拉太妃糖机拉回正常尺寸。第四个出局。",
@@ -475,8 +447,6 @@ window.CCTF = {
     {
       "id": "n15",
       "no": "15",
-      "actZh": "第四幕 · 终局",
-      "actEn": "Act IV · The Last Act",
       "titleZh": "旺卡揭晓的答案",
       "titleEn": "Wonka's Real Prize",
       "textZh": "参观结束，只剩查理和约瑟夫爷爷。旺卡这才说出真相：这场参观是一场「选继承人」的考验，他要找一个不贪婪、愿意听懂他话的孩子——而这个人就是查理。",
@@ -504,8 +474,6 @@ window.CCTF = {
     {
       "id": "n16",
       "no": "16",
-      "actZh": "第四幕 · 终局",
-      "actEn": "Act IV · The Last Act",
       "titleZh": "查理的拒绝",
       "titleEn": "Charlie Says No",
       "textZh": "继承工厂有个条件：查理必须永远离开家人。查理毫不犹豫地拒绝了——对他来说，家人比全世界最大的工厂更重要。这一幕，让旺卡第一次认真重新审视「家庭」这两个字。",
@@ -533,8 +501,6 @@ window.CCTF = {
     {
       "id": "n17",
       "no": "17",
-      "actZh": "第四幕 · 终局",
-      "actEn": "Act IV · The Last Act",
       "titleZh": "父子和解，一家人住进工厂",
       "titleEn": "Reunion — and a New Home",
       "textZh": "在查理的影响下，旺卡回到童年住过的房子，与多年失和、一直默默收集他剪报的牙医父亲威尔伯重逢和解。随后，巴克特一家七口搬进工厂，旺卡也成了这个家的一员。",
