@@ -9,7 +9,7 @@ window.CCTF = {
       "langBadge": "中文",
       "switchTo": "EN",
       "title": "查理和巧克力工厂",
-      "titleEn": "Charlie and the Chocolate Factory",
+      "titleEn": "",
       "subtitle": "",
       "heroTag": "",
       "hintScroll": "",
@@ -26,7 +26,7 @@ window.CCTF = {
     "en": {
       "langBadge": "EN",
       "switchTo": "中文",
-      "title": "",
+      "title": "Charlie and the Chocolate Factory",
       "titleEn": "",
       "subtitle": "",
       "heroTag": "",
