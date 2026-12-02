@@ -4,7 +4,7 @@ Charlie and the Chocolate Factory — plot timeline site + submission document
 这个文件夹里有两样东西：
 
 1. 网站本体
-   index.html          剧情时间线主页面（17 个剧情节点、9 位角色、中英切换）
+   index.html          剧情时间线主页面（17 个剧情节点、中英切换）
    css/ js/ assets/    样式、数据与交互、61 张图片
    scene3d.html        3D 场景页（已从主站下线，直接输入网址仍可打开）
    README.md / README.en.md   网站的中英文说明

@@ -5,13 +5,12 @@ describes the same project, the same files and the same limitations.
 
 A fan-made timeline page built around the 2005 Tim Burton film *Charlie and the Chocolate Factory*.
 
-- Horizontally scrolling timeline covering **17 plot beats** across four acts (Prologue / The Golden
-  Ticket Craze / Inside the Factory / Resolution)
+- Horizontally scrolling timeline covering **17 plot beats** (still grouped into four acts in the
+  data, but **act names are not shown on the page** — cards carry only their number, 01–17)
 - Each beat carries film stills. Clicking a still opens a **scene view**: stills on the left
   (switchable thumbnails), a written description of that beat on the right
-- **Nine characters** appear at the beats where they enter the story. Clicking a name or portrait
-  opens a profile card: names in both languages, the 2005 cast member, a short biography and source links
-- The whole site switches between **Chinese and English** from the header button; the choice is remembered
+- **English by default**: the first screen every visitor sees is the English edition; the header button
+  switches to Chinese for the current page only (a reload returns to English)
 - **Self-running demo**: after 5 seconds without mouse, wheel or keyboard input the timeline starts
   playing on its own — each beat holds for **30 seconds** (its card scrolls to the centre and its still
   dialog opens, cycling through that beat's three stills every 10 seconds). After all 17 beats it
@@ -37,10 +36,9 @@ python3 -m http.server 8765
 charlie-chocolate-factory/
 ├── index.html          # page skeleton
 ├── css/style.css       # styling (golden-ticket cards, horizontal timeline, two-column scene dialog)
-├── js/data.js          # data: UI strings / film facts / characters / plot beats (bilingual)
+├── js/data.js          # data: UI strings / film facts / plot beats (bilingual)
 ├── js/app.js           # interaction: rendering, language switch, dialogs, horizontal scroll, auto-play
 ├── assets/img/
-│   ├── chars/          # nine character portraits
 │   ├── scenes/         # 51 stills (three per beat)
 │   └── poster.jpg      # film poster
 ├── scripts/
@@ -137,7 +135,7 @@ Local preview is unaffected: double-click `启动/启动剧情站.command` in th
 - Start: `bash bin/admin.sh start` (or “网站-换图后台” in the 🍫巧克力工厂 Desktop folder), then open
   `http://127.0.0.1:8770/`
 - Stop: `bash bin/admin.sh stop`. Status: `bash bin/admin.sh status`
-- What it does: lists all 61 replaceable slots (poster, nine characters, 51 stills). The interface and
+- What it does: lists all 52 replaceable slots (poster and 51 stills). The interface and
   every slot name and note are **bilingual on one screen**. An uploaded image is converted to JPEG
   (longest edge 1200 px) and written over the site file; the first replacement backs up the original,
   and every slot can be restored in one click. Refresh the site to see the change.

@@ -1,10 +1,10 @@
 <!DOCTYPE html>
-<html lang="zh-CN">
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>冬季音乐会项目 · Winter Concert Project</title>
-<meta name="description" content="两个静态站点：查理和巧克力工厂剧情时间线，以及 Wonka's Winter Factory Concert 金色门票。">
+<title>Winter Concert Project</title>
+<meta name="description" content="A story timeline for Charlie and the Chocolate Factory (2005): 17 plot beats, scene stills, English and Chinese.">
 <style>
   :root {
     --bg: #0d0b12;
@@ -26,10 +26,10 @@
       radial-gradient(120% 80% at 50% 0%, #1d1530 0%, rgba(13, 11, 18, 0) 62%),
       var(--bg);
     color: var(--text);
-    font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", sans-serif;
     -webkit-font-smoothing: antialiased;
   }
-  main { width: 100%; max-width: 860px; }
+  main { width: 100%; max-width: 720px; }
   header { text-align: center; margin-bottom: clamp(24px, 5vw, 44px); }
   .eyebrow {
     font-size: 12px;
@@ -45,14 +45,9 @@
     letter-spacing: .02em;
   }
   h1 span { display: block; color: var(--gold); font-size: .62em; letter-spacing: .12em; margin-top: 10px; }
-  .cards {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
-    gap: 16px;
-  }
   a.card {
     display: block;
-    padding: 26px 24px;
+    padding: 30px 28px;
     border: 1px solid var(--line);
     border-radius: 16px;
     background: linear-gradient(160deg, #1b1626 0%, #141019 100%);
@@ -71,9 +66,9 @@
     text-transform: uppercase;
     color: var(--gold);
   }
-  .card h2 { margin: 10px 0 8px; font-size: 19px; font-weight: 600; }
+  .card h2 { margin: 10px 0 8px; font-size: 21px; font-weight: 600; }
   .card p { margin: 0; font-size: 13.5px; line-height: 1.75; color: var(--muted); }
-  .card .go { display: inline-block; margin-top: 16px; font-size: 13px; color: var(--gold); }
+  .card .go { display: inline-block; margin-top: 18px; font-size: 13px; color: var(--gold); }
   footer {
     margin-top: clamp(24px, 5vw, 40px);
     font-size: 12px;
@@ -87,28 +82,19 @@
 <main>
   <header>
     <p class="eyebrow">Winter Concert · 2026</p>
-    <h1>冬季音乐会项目<span>Winter Concert Project</span></h1>
+    <h1>Winter Concert Project<span>冬季音乐会项目</span></h1>
   </header>
 
-  <div class="cards">
-    <a class="card" href="./01-plot-site/">
-      <span class="tag">Site 01 · 剧情</span>
-      <h2>查理和巧克力工厂 · 剧情时间线</h2>
-      <p>2005 年影片的 17 个剧情节点、9 位角色登场，可点剧照看场景说明，中英双语切换。</p>
-      <span class="go">打开剧情站 →</span>
-    </a>
-
-    <a class="card" href="./02-concert-site/">
-      <span class="tag">Site 02 · 音乐会</span>
-      <h2>Wonka's Winter Factory Concert</h2>
-      <p>输入名字，一键生成并下载属于你的金色门票；座位与通行码由姓名计算，中英双语切换。</p>
-      <span class="go">打开票站 →</span>
-    </a>
-  </div>
+  <a class="card" href="./01-plot-site/">
+    <span class="tag">Story Timeline</span>
+    <h2>Charlie and the Chocolate Factory</h2>
+    <p>2005, directed by Tim Burton. 17 story beats, scene stills with notes. English by default, one click to 中文.</p>
+    <span class="go">Open the story timeline →</span>
+  </a>
 
   <footer>
-    两个站点均为纯静态页面，全部在浏览器里运行。<br>
-    剧情站为影迷向学习作品，与华纳兄弟及相关权利人无关联；影片与角色形象版权归其所有。
+    A static page — everything runs in the browser.<br>
+    A fan-made educational project, not affiliated with Warner Bros.; all film imagery belongs to its rights holders.
   </footer>
 </main>
 </body>

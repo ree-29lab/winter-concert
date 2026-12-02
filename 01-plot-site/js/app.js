@@ -1,5 +1,5 @@
 /* 查理和巧克力工厂 · 剧情时间线 交互逻辑
- * 中英切换 · 横向时间线滚动 · 场景弹窗（剧照+描述） · 人物弹窗
+ * 中英切换 · 横向时间线滚动 · 场景弹窗（剧照+描述）
  */
 (function () {
   "use strict";
@@ -9,18 +9,11 @@
 
   var UI = DATA.UI;
   var FILM = DATA.FILM;
-  var CHARS = DATA.CHARACTERS;
   var TIMELINE = DATA.TIMELINE;
 
-  var charById = {};
-  CHARS.forEach(function (c) { charById[c.id] = c; });
-
-  var LANG_KEY = "cctf-lang";
-  var lang = "zh";
-  try {
-    var saved = window.localStorage.getItem(LANG_KEY);
-    if (saved === "en" || saved === "zh") lang = saved;
-  } catch (e) { /* localStorage 不可用则用默认语言 */ }
+  /* 站点默认英文（打开即是英文版）；右下角按钮可切中文，切换只在本页有效，
+     刷新后仍回到英文——这样每个来访者看到的第一屏都是英文。 */
+  var lang = "en";
 
   var $ = function (sel, root) { return (root || document).querySelector(sel); };
   var $$ = function (sel, root) { return Array.prototype.slice.call((root || document).querySelectorAll(sel)); };
@@ -57,7 +50,6 @@
     $("#heroSub").textContent = u.subtitle;
     $("#hintScroll").textContent = u.hintScroll;
     $("#hintPhoto").textContent = u.hintPhoto;
-    $("#hintChar").textContent = u.hintChar;
 
     var btn = $("#langToggle");
     btn.textContent = u.switchTo;
@@ -88,33 +80,7 @@
     });
   }
 
-  function charChip(c) {
-    var btn = document.createElement("button");
-    btn.type = "button";
-    btn.className = "char-chip";
-    btn.setAttribute("data-char", c.id);
-    btn.setAttribute("aria-label", c["name" + (lang === "zh" ? "Zh" : "En")]);
-    var img = document.createElement("img");
-    img.src = c.photo;
-    img.alt = "";
-    img.loading = "lazy";
-    img.addEventListener("error", function () {
-      img.remove();
-      var span = document.createElement("span");
-      span.className = "chip-fallback";
-      span.textContent = c["name" + (lang === "zh" ? "Zh" : "En")].charAt(0);
-      btn.insertBefore(span, btn.firstChild);
-    });
-    var name = document.createElement("span");
-    name.className = "chip-name";
-    name.textContent = c["name" + (lang === "zh" ? "Zh" : "En")];
-    btn.appendChild(img);
-    btn.appendChild(name);
-    return btn;
-  }
-
-  function ticket(node, prevAct) {
-    var u = t();
+  function ticket(node) {
     var el = document.createElement("article");
     el.className = "ticket";
     el.setAttribute("data-scene", node.id);
@@ -128,11 +94,7 @@
     var no = document.createElement("span");
     no.className = "ticket-no";
     no.textContent = node.no;
-    var act = document.createElement("span");
-    act.className = "ticket-act";
-    act.textContent = pick(node, "act");
     top.appendChild(no);
-    top.appendChild(act);
     el.appendChild(top);
 
     var photoBtn = document.createElement("button");
@@ -160,35 +122,14 @@
     p.textContent = pick(node, "text");
     el.appendChild(p);
 
-    var cast = document.createElement("div");
-    cast.className = "cast";
-    var label = document.createElement("span");
-    label.className = "cast-label";
-    label.textContent = u.cast;
-    cast.appendChild(label);
-    node.chars.forEach(function (cid) {
-      var c = charById[cid];
-      if (c) cast.appendChild(charChip(c));
-    });
-    el.appendChild(cast);
-
     return el;
   }
 
   function renderTimeline() {
     var track = $("#tlTrack");
     track.innerHTML = "";
-    var prevAct = "";
     TIMELINE.forEach(function (node) {
-      var actName = pick(node, "act");
-      if (actName !== prevAct) {
-        var label = document.createElement("div");
-        label.className = "act-label";
-        label.textContent = actName;
-        track.appendChild(label);
-        prevAct = actName;
-      }
-      track.appendChild(ticket(node, prevAct));
+      track.appendChild(ticket(node));
     });
     observeTickets();
     updateProgress();
@@ -241,7 +182,6 @@
     var i = Math.max(0, Math.min(state.sceneIndex, imgs.length - 1));
     var cur = imgs[i];
 
-    $("#sceneKicker").textContent = pick(node, "act");
     $("#sceneTitle").textContent = pick(node, "title");
     $("#sceneDesc").textContent = pick(node, "scene");
     $("#sceneSrc").textContent = u.sceneSource;
@@ -278,56 +218,6 @@
     var d = $("#sceneDialog");
     if (d.open) d.close();
     state.scene = null;
-  }
-
-  /* ============================ 人物弹窗 ============================ */
-
-  var lastCharFocus = null;
-
-  function openChar(cid) {
-    var c = charById[cid];
-    if (!c) return;
-    var u = t();
-    var d = $("#charDialog");
-
-    $("#charKicker").textContent = u.cast + " · " + (lang === "zh" ? "人物介绍" : "Character");
-    $("#charName").textContent = c["name" + (lang === "zh" ? "Zh" : "En")];
-    $("#charActor").textContent = (lang === "zh" ? "演员： " + c.actorZh : "Played by " + c.actorEn);
-    $("#charTag").textContent = pick(c, "tagline");
-
-    var bio = $("#charBio");
-    bio.innerHTML = "";
-    pick(c, "bio").forEach(function (para) {
-      var p = document.createElement("p");
-      p.textContent = para;
-      bio.appendChild(p);
-    });
-
-    var src = $("#charSrc");
-    src.innerHTML = "";
-    var label = document.createElement("span");
-    label.textContent = u.charSource;
-    src.appendChild(label);
-    c.sources.forEach(function (s) {
-      var a = document.createElement("a");
-      a.href = s.url;
-      a.target = "_blank";
-      a.rel = "noopener noreferrer";
-      a.textContent = s.label + " ↗";
-      src.appendChild(a);
-    });
-
-    var img = $("#charImg");
-    img.src = c.photo;
-    img.alt = c["name" + (lang === "zh" ? "Zh" : "En")];
-    img.onerror = function () {
-      img.removeAttribute("src");
-      img.style.display = "none";
-    };
-
-    lastCharFocus = document.activeElement;
-    document.documentElement.classList.add("modal-open");
-    if (!d.open) d.showModal();
   }
 
   /* ============================ 交互绑定 ============================ */
@@ -447,8 +337,6 @@
     track.addEventListener("click", function (e) {
       var photo = e.target.closest("[data-scene-btn]");
       if (photo) { openScene(photo.getAttribute("data-scene-btn"), 0); return; }
-      var chip = e.target.closest("[data-char]");
-      if (chip) { openChar(chip.getAttribute("data-char")); return; }
     });
 
     // 场景弹窗：键盘左右切换图片
@@ -469,9 +357,8 @@
 
   function bindDialogs() {
     var sd = $("#sceneDialog");
-    var cd = $("#charDialog");
 
-    [sd, cd].forEach(function (d) {
+    [sd].forEach(function (d) {
       $$("[data-close]", d).forEach(function (b) {
         b.addEventListener("click", function () { d.close(); });
       });
@@ -489,16 +376,11 @@
   function bindLang() {
     $("#langToggle").addEventListener("click", function () {
       lang = lang === "zh" ? "en" : "zh";
-      try { window.localStorage.setItem(LANG_KEY, lang); } catch (e) { /* 无法持久化时忽略 */ }
       var tl = $("#timeline");
       var keepScroll = tl ? tl.scrollLeft : 0;
       renderAll();
       if (tl) tl.scrollLeft = keepScroll;
       if ($("#sceneDialog").open) fillScene();
-      if ($("#charDialog").open) {
-        var cid = $("#charDialog").getAttribute("data-cid");
-        if (cid) openChar(cid);
-      }
     });
   }
 
@@ -620,10 +502,5 @@
     bindTimeline();
     bindDialogs();
     bindLang();
-    var track = $("#tlTrack");
-    track.addEventListener("click", function (e) {
-      var chip = e.target.closest("[data-char]");
-      if (chip) $("#charDialog").setAttribute("data-cid", chip.getAttribute("data-char"));
-    }, true);
   });
 })();
