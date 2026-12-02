@@ -9,37 +9,17 @@ window.CCTF = {
       "langBadge": "中文",
       "switchTo": "EN",
       "title": "查理和巧克力工厂",
-      "titleEn": "",
-      "subtitle": "",
-      "heroTag": "",
-      "hintScroll": "",
-      "hintPhoto": "",
       "btnPrev": "上一幕",
       "btnNext": "下一幕",
-      "close": "关闭",
-      "sceneSource": "",
-      "captionGeneric": "",
-      "captionGenericEn": "",
-      "footerTitle": "",
-      "footerText": ""
+      "close": "关闭"
     },
     "en": {
       "langBadge": "EN",
       "switchTo": "中文",
       "title": "Charlie and the Chocolate Factory",
-      "titleEn": "",
-      "subtitle": "",
-      "heroTag": "",
-      "hintScroll": "",
-      "hintPhoto": "",
       "btnPrev": "Previous",
       "btnNext": "Next",
-      "close": "Close",
-      "sceneSource": "",
-      "captionGeneric": "",
-      "captionGenericEn": "",
-      "footerTitle": "",
-      "footerText": ""
+      "close": "Close"
     }
   },
   "FILM": {
