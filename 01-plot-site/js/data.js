@@ -10,8 +10,8 @@ window.CCTF = {
       "switchTo": "EN",
       "title": "查理和巧克力工厂",
       "titleEn": "Charlie and the Chocolate Factory",
-      "subtitle": "2005 · 蒂姆·波顿执导　剧情时间线",
-      "heroTag": "一张金券，五个孩子，一座工厂",
+      "subtitle": "hi",
+      "heroTag": "hello",
       "hintScroll": "",
       "hintPhoto": "",
       "btnPrev": "上一幕",
@@ -43,13 +43,13 @@ window.CCTF = {
     }
   },
   "FILM": {
-    "titleZh": "查理和巧克力工厂",
-    "titleEn": "Charlie and the Chocolate Factory",
-    "year": 2005,
-    "directorZh": "蒂姆·波顿",
-    "directorEn": "Tim Burton",
-    "starsZh": "约翰尼·德普 · 弗莱迪·海默",
-    "starsEn": "Johnny Depp · Freddie Highmore",
+    "titleZh": "",
+    "titleEn": "",
+    "year": "",
+    "directorZh": "",
+    "directorEn": "",
+    "starsZh": "",
+    "starsEn": "",
     "sources": []
   },
   "TIMELINE": [
