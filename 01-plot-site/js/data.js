@@ -9,28 +9,61 @@ window.CCTF = {
       "langBadge": "中文",
       "switchTo": "EN",
       "title": "查理和巧克力工厂",
+      "titleEn": "Charlie and the Chocolate Factory",
+      "subtitle": "2005 · 蒂姆·波顿执导　剧情时间线",
+      "heroTag": "一张金券，五个孩子，一座工厂",
+      "hintScroll": "左右拖动 / 滚动滚轮浏览时间线",
+      "hintPhoto": "点击照片，查看该情节的剧照与描述",
       "btnPrev": "上一幕",
       "btnNext": "下一幕",
-      "close": "关闭"
+      "close": "关闭",
+      "sceneSource": "图源：百度百科词条图册 · 2005 年电影《查理和巧克力工厂》",
+      "captionGeneric": "《查理和巧克力工厂》（2005）剧照",
+      "captionGenericEn": "Still from Charlie and the Chocolate Factory (2005)",
+      "footerTitle": "资料来源与说明",
+      "footerText": "本站为影迷向非商业展示页面。剧情与人物资料整理自百度百科（电影词条与角色词条），并以维基百科交叉参照；照片取自百度百科词条图册中的电影剧照、海报与角色概述图。影片及角色形象版权归华纳兄弟影片公司及相关权利人所有。"
     },
     "en": {
       "langBadge": "EN",
       "switchTo": "中文",
       "title": "Charlie and the Chocolate Factory",
+      "titleEn": "查理和巧克力工厂",
+      "subtitle": "2005 · Directed by Tim Burton　Story Timeline",
+      "heroTag": "One golden ticket, five children, one incredible factory",
+      "hintScroll": "Drag or scroll to explore the timeline",
+      "hintPhoto": "Click a photo to view stills and a description of that scene",
       "btnPrev": "Previous",
       "btnNext": "Next",
-      "close": "Close"
+      "close": "Close",
+      "sceneSource": "Still from the 2005 film Charlie and the Chocolate Factory · Images: Baidu Baike galleries",
+      "captionGeneric": "Still from Charlie and the Chocolate Factory (2005)",
+      "captionGenericEn": "《查理和巧克力工厂》（2005）剧照",
+      "footerTitle": "Sources & Notes",
+      "footerText": "A non-commercial fan page. Plot and character notes are adapted from Baidu Baike (film and character entries) and cross-checked against Wikipedia; photos come from film stills, the poster, and character portraits in Baidu Baike galleries. All film and character imagery is © Warner Bros. Pictures and related rights holders."
     }
   },
   "FILM": {
-    "titleZh": "",
-    "titleEn": "",
-    "year": "",
-    "directorZh": "",
-    "directorEn": "",
-    "starsZh": "",
-    "starsEn": "",
-    "sources": []
+    "titleZh": "查理和巧克力工厂",
+    "titleEn": "Charlie and the Chocolate Factory",
+    "year": 2005,
+    "directorZh": "蒂姆·波顿",
+    "directorEn": "Tim Burton",
+    "starsZh": "约翰尼·德普 · 弗莱迪·海默",
+    "starsEn": "Johnny Depp · Freddie Highmore",
+    "sources": [
+      {
+        "label": "百度百科 · 查理和巧克力工厂",
+        "url": "https://baike.baidu.com/item/查理和巧克力工厂/85490"
+      },
+      {
+        "label": "中文维基百科 · 查理和巧克力工厂",
+        "url": "https://zh.wikipedia.org/wiki/查理和巧克力工厂"
+      },
+      {
+        "label": "Wikipedia · Charlie and the Chocolate Factory (film)",
+        "url": "https://en.wikipedia.org/wiki/Charlie_and_the_Chocolate_Factory_(film)"
+      }
+    ]
   },
   "TIMELINE": [
     {

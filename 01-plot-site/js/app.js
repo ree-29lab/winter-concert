@@ -45,17 +45,24 @@
       : u.title + " · Story Timeline";
 
     $("#brand").textContent = "2005 · TIM BURTON";
+    $("#heroTag").textContent = u.heroTag;
     $("#heroTitle").textContent = u.title;
+    $("#heroSub").textContent = u.subtitle;
+    $("#hintScroll").textContent = u.hintScroll;
+    $("#hintPhoto").textContent = u.hintPhoto;
 
     var btn = $("#langToggle");
     btn.textContent = u.switchTo;
     btn.setAttribute("aria-label", lang === "zh" ? "Switch to English" : "切换为中文");
   }
 
-  /* 页脚只放还在的东西：资料来源链接 + 版权声明。
-     影片信息（年份/导演/主演）留空时，那半句「Directed by … 」整段不出，
-     免得页面上挂着「· Directed by · Starring」这种半截话。 */
   function renderFooter() {
+    var u = t();
+    $("#footerTitle").textContent = u.footerTitle;
+    $("#footerText").textContent = u.footerText;
+    /* 页脚那半句「年份 · 导演 · 主演」按内容拼：留空的项不参与，
+       免得文案清空后页面上挂着「· Directed by · Starring」这种半截话。
+       结构不动，只是空的不显示。 */
     var credit = [];
     if (FILM.year) credit.push(String(FILM.year));
     if (lang === "zh") {
@@ -65,10 +72,10 @@
       if (FILM.directorEn) credit.push("Directed by " + FILM.directorEn);
       if (FILM.starsEn) credit.push("Starring " + FILM.starsEn);
     }
-
     var disclaimer = lang === "zh"
       ? "本站为影迷向学习作品，与华纳兄弟及相关权利人无关联；影片与角色形象版权归其所有。"
       : "A fan-made educational project, not affiliated with Warner Bros.; all film imagery belongs to its rights holders.";
+    $("#footerNote").textContent = credit.concat(disclaimer).join(" · ");
 
     var links = $("#footerLinks");
     links.innerHTML = "";
@@ -80,9 +87,6 @@
       a.textContent = s.label + " ↗";
       links.appendChild(a);
     });
-    links.style.display = links.children.length ? "" : "none";
-
-    $("#footerNote").textContent = credit.concat(disclaimer).join(" · ");
   }
 
   function ticket(node) {
@@ -189,6 +193,7 @@
 
     $("#sceneTitle").textContent = pick(node, "title");
     $("#sceneDesc").textContent = pick(node, "scene");
+    $("#sceneSrc").textContent = u.sceneSource;
 
     var main = $("#sceneMain");
     main.src = cur.src;
