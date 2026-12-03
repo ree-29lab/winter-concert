@@ -38,7 +38,7 @@ window.CCTF = {
       "sceneSource": "",
       "captionGeneric": "",
       "captionGenericEn": "",
-      "footerTitle": "",
+      "footerTitle": "G12 Ree Ren",
       "footerText": ""
     }
   },
