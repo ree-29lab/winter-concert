@@ -63,8 +63,11 @@
     $("#heroTag").textContent = u.heroTag;
     $("#heroTitle").textContent = u.title;
     $("#heroSub").textContent = u.subtitle;
+    /* 两条提示留空就整块收起来，不留一块空白在标题下面 */
     $("#hintScroll").textContent = u.hintScroll;
     $("#hintPhoto").textContent = u.hintPhoto;
+    var hints = $(".hero-hints");
+    if (hints) hints.hidden = !(u.hintScroll || u.hintPhoto);
 
     var btn = $("#langToggle");
     btn.textContent = u.switchTo;

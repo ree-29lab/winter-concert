@@ -140,6 +140,10 @@ button { font-family: inherit; }
   margin-top: 22px;
 }
 
+.hero-hints[hidden] { display: none; }
+
+.hint:empty { display: none; }
+
 .hint {
   font-size: 13px;
   color: var(--cream-dim);
