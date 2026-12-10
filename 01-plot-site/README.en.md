@@ -14,8 +14,8 @@ A **scene-by-scene companion** to the HC Winter Concert stage production:
   Part Four The Factory Tour / Part Five Wonka's Secret & Finale)
 - 2–5 stills per scene (51 in total). Clicking a still opens the **scene view**: stills on the left (switchable
   thumbnails), the written note for that scene on the right
-- **English by default**: the first screen every visitor sees is English; the header button switches to
-  Chinese for the current page only (a reload returns to English)
+- **Chinese by default**: the first screen every visitor sees is Chinese; the header button switches to
+  English for the current page only (a reload returns to Chinese)
 - **Self-running demo**: after **25 seconds** without mouse, wheel or keyboard input the timeline
   starts on its own. How long each card holds depends on its still count — **26 seconds minimum, plus
   6 seconds per photo** (32 s for one still, 56 s for five) — enough to read the note and look at the

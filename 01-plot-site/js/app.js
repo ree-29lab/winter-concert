@@ -12,9 +12,9 @@
   var TIMELINE = DATA.TIMELINE;
   var PARTS = DATA.PARTS || [];
 
-  /* 站点默认英文（打开即是英文版）；右下角按钮可切中文，切换只在本页有效，
-     刷新后仍回到英文——这样每个来访者看到的第一屏都是英文。 */
-  var lang = "en";
+  /* 站点默认中文（打开即是中文版）；页头按钮可切英文，切换只在本页有效，
+     刷新后仍回到中文——来看演出的多是中文读者，第一屏先说中文。 */
+  var lang = "zh";
 
   var $ = function (sel, root) { return (root || document).querySelector(sel); };
   var $$ = function (sel, root) { return Array.prototype.slice.call((root || document).querySelectorAll(sel)); };
