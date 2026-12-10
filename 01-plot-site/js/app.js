@@ -10,6 +10,7 @@
   var UI = DATA.UI;
   var FILM = DATA.FILM;
   var TIMELINE = DATA.TIMELINE;
+  var PARTS = DATA.PARTS || [];
 
   /* 站点默认英文（打开即是英文版）；右下角按钮可切中文，切换只在本页有效，
      刷新后仍回到英文——这样每个来访者看到的第一屏都是英文。 */
@@ -24,16 +25,30 @@
     return obj[key] != null ? obj[key] : obj[base + "Zh"];
   }
 
+  /* 段名在数据里是「第四部分 · 工厂之旅」这种整串，卡片上只挂前半截，
+     整串留给弹窗顶部——不然一整排卡片右侧都是同一行长字，太吵。 */
+  function shortAct(node) {
+    var full = pick(node, "act") || "";
+    return full.split("·")[0].trim();
+  }
+
   var state = { scene: null, sceneIndex: 0 };
 
-  /* 自动播放：闲置 IDLE_MS 毫秒没人操作就自己开始；
-     每一格 plot 展示 PLAY_MS 毫秒，跑完最后一格回到第一格继续。 */
-  var IDLE_MS = 5000;      // 多久没操作就开播
-  var PLAY_MS = 30000;     // 每个 plot 的展示时长
+  /* 自动播放：人是来看内容的，不是来看轮播的——闲置 25 秒才自己开播；
+     每张卡停多久按它有几张剧照算——26 秒起步，每多一张加 6 秒
+     （光读那段说明就要二十来秒，照片还得一张张看过去）。 */
+  var IDLE_MS = 25000;
+  var PLAY_BASE_MS = 26000;
+  var PLAY_PER_PHOTO_MS = 6000;
   var PLAY_LEAD_MS = 500;  // 先滑到该格，过了这段时间再弹剧照
   var PLAY_TICK_MS = 120;  // 心跳间隔（计时、切格都靠它）
   var activeAt = Date.now();
-  var play = { on: false, index: 0, startedAt: 0, opened: false };
+  var play = { on: false, index: 0, startedAt: 0, opened: false, duration: PLAY_BASE_MS };
+
+  function playMs(node) {
+    var n = node && node.imgs ? node.imgs.length : 0;
+    return PLAY_BASE_MS + PLAY_PER_PHOTO_MS * n;
+  }
 
   /* ============================ 渲染 ============================ */
 
@@ -41,8 +56,8 @@
     var u = t();
     document.documentElement.lang = lang === "zh" ? "zh-CN" : "en";
     document.title = lang === "zh"
-      ? u.title + " · 剧情时间线"
-      : u.title + " · Story Timeline";
+      ? u.title + " · 演出剧情导览"
+      : u.title + " · Scene Guide";
 
     $("#brand").textContent = "2026 · ARTS & DESIGN";
     $("#heroTag").textContent = u.heroTag;
@@ -73,8 +88,8 @@
       if (FILM.starsEn) credit.push("Starring " + FILM.starsEn);
     }
     var disclaimer = lang === "zh"
-      ? "本站为影迷向学习作品，与华纳兄弟及相关权利人无关联；影片与角色形象版权归其所有。"
-      : "A fan-made educational project, not affiliated with Warner Bros.; all film imagery belongs to its rights holders.";
+      ? "剧照摄于 2026-12-09 连排 · 剧本 CCF Official Script V2 · 导演 Mr. Matt · 音乐 Ms. Allen & Ms. Katie · 舞蹈 Mr. Matt & Mr. Toddy · 总策划 Ms. Sierra"
+      : "Rehearsal stills, 9 December 2026 · Script: CCF Official Script V2 · Directed by Mr. Matt · Music: Ms. Allen & Ms. Katie · Dance: Mr. Matt & Mr. Toddy · Chief Planner: Ms. Sierra";
     $("#footerNote").textContent = credit.concat(disclaimer).join(" · ");
 
     var links = $("#footerLinks");
@@ -104,22 +119,39 @@
     no.className = "ticket-no";
     no.textContent = node.no;
     top.appendChild(no);
+    /* 演出分五部分，编号右边挂一枚小字定位；完整段名放在弹窗里，卡片上不重复长串 */
+    var part = document.createElement("span");
+    part.className = "ticket-part";
+    part.textContent = shortAct(node);
+    top.appendChild(part);
     el.appendChild(top);
 
-    var photoBtn = document.createElement("button");
-    photoBtn.type = "button";
-    photoBtn.className = "photo-btn";
-    photoBtn.setAttribute("data-scene-btn", node.id);
-    photoBtn.setAttribute("aria-label",
-      (lang === "zh" ? "查看「" + pick(node, "title") + "」的情节剧照"
-                     : "View stills for “" + pick(node, "title") + "”"));
-    var img = document.createElement("img");
-    img.src = node.imgs[0].src;
-    img.alt = pick(node.imgs[0], "cap");
-    img.loading = "lazy";
-    img.addEventListener("error", function () { img.src = "assets/img/poster.jpg"; });
-    photoBtn.appendChild(img);
-    el.appendChild(photoBtn);
+    /* 有的场次连排没拍到（第 18、19 场），没有照片就只出文字，不留空按钮 */
+    var first = node.imgs && node.imgs[0];
+    if (first) {
+      var photoBtn = document.createElement("button");
+      photoBtn.type = "button";
+      photoBtn.className = "photo-btn";
+      photoBtn.setAttribute("data-scene-btn", node.id);
+      photoBtn.setAttribute("aria-label",
+        (lang === "zh" ? "查看「" + pick(node, "title") + "」的情节剧照"
+                       : "View stills for “" + pick(node, "title") + "”"));
+      var img = document.createElement("img");
+      img.src = first.src;
+      img.alt = pick(first, "cap");
+      img.loading = "lazy";
+      img.addEventListener("error", function () { img.src = "assets/img/poster.jpg"; });
+      photoBtn.appendChild(img);
+      el.appendChild(photoBtn);
+    } else {
+      el.classList.add("ticket-nophoto");
+      var voidBox = document.createElement("div");
+      voidBox.className = "photo-void";
+      voidBox.textContent = lang === "zh"
+        ? "这一场连排没拍到 · 待补"
+        : "No rehearsal stills for this scene yet";
+      el.appendChild(voidBox);
+    }
 
     var h3 = document.createElement("h3");
     h3.className = "ticket-title";
@@ -134,10 +166,47 @@
     return el;
   }
 
+  /* 每个部分开头的说明卡：节目单上的段名 + 这一段讲了什么 + 共几场 */
+  function partCard(node, count) {
+    var el = document.createElement("article");
+    el.className = "part-card";
+
+    var no = document.createElement("span");
+    no.className = "part-card-no";
+    no.textContent = shortAct(node);
+    el.appendChild(no);
+
+    var h = document.createElement("h2");
+    h.className = "part-card-title";
+    h.textContent = pick(node, "act");
+    el.appendChild(h);
+
+    var info = null;
+    PARTS.forEach(function (p) { if (p.actZh === node.actZh) info = p; });
+    var p = document.createElement("p");
+    p.className = "part-card-desc";
+    p.textContent = info ? pick(info, "desc") : "";
+    el.appendChild(p);
+
+    var meta = document.createElement("span");
+    meta.className = "part-card-meta";
+    meta.textContent = lang === "zh" ? "本部分 " + count + " 场" : count + " scenes in this part";
+    el.appendChild(meta);
+
+    return el;
+  }
+
   function renderTimeline() {
     var track = $("#tlTrack");
     track.innerHTML = "";
+    var counts = {};
+    TIMELINE.forEach(function (n) { counts[n.actZh] = (counts[n.actZh] || 0) + 1; });
+    var lastAct = null;
     TIMELINE.forEach(function (node) {
+      if (node.actZh !== lastAct) {
+        track.appendChild(partCard(node, counts[node.actZh] || 0));
+        lastAct = node.actZh;
+      }
       track.appendChild(ticket(node));
     });
     observeTickets();
@@ -192,6 +261,7 @@
     var cur = imgs[i];
 
     $("#sceneTitle").textContent = pick(node, "title");
+    $("#sceneAct").textContent = pick(node, "act");
     $("#sceneDesc").textContent = pick(node, "scene");
     $("#sceneSrc").textContent = u.sceneSource;
 
@@ -437,6 +507,7 @@
   function gotoPlot(i) {
     play.index = i;
     play.startedAt = Date.now();
+    play.duration = playMs(TIMELINE[i]);
     play.opened = false;
     markPlaying(i);
     centerTicket(i);
@@ -447,10 +518,10 @@
     // 标签页在后台时计时会被浏览器节流，先别推进，回来重新计满这一格
     if (document.hidden) { play.startedAt = Date.now(); return; }
     var elapsed = Date.now() - play.startedAt;
-    var leftMs = PLAY_MS - elapsed;
+    var leftMs = play.duration - elapsed;
 
     $("#progressBar").style.width =
-      Math.min(100, ((play.index + Math.min(1, elapsed / PLAY_MS)) / TIMELINE.length) * 100) + "%";
+      Math.min(100, ((play.index + Math.min(1, elapsed / play.duration)) / TIMELINE.length) * 100) + "%";
 
     if (!play.opened && elapsed >= PLAY_LEAD_MS) {
       play.opened = true;
@@ -460,7 +531,7 @@
     // 这一格若有多张剧照，把 30 秒平分给它们，按时间轮着放（不另设计时器，直接由已过时长推）
     if (play.opened && state.scene && state.scene.imgs.length > 1) {
       var n = state.scene.imgs.length;
-      var at = Math.min(n - 1, Math.floor((elapsed / PLAY_MS) * n));
+      var at = Math.min(n - 1, Math.floor((elapsed / play.duration) * n));
       if (at !== state.sceneIndex) {
         state.sceneIndex = at;
         fillScene();

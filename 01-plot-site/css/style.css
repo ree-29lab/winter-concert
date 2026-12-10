@@ -330,6 +330,39 @@ button { font-family: inherit; }
   text-shadow: 0 0 24px rgba(233, 185, 73, 0.35);
 }
 
+/* 段标：节目单上那五个 Part，挂在编号右边当小字 */
+.ticket-part {
+  flex: 1;
+  min-width: 0;
+  font-family: var(--font-en);
+  font-size: 10.5px;
+  line-height: 1.5;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  text-align: right;
+  color: var(--purple-soft);
+  opacity: 0.8;
+}
+
+/* 连排没拍到的场次：用一块虚线占位，只出文字，不留空按钮 */
+.photo-void {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  place-items: center;
+  margin: 14px 0 12px;
+  padding: 0 18px;
+  aspect-ratio: 16 / 10.2;
+  border: 1px dashed rgba(233, 185, 73, 0.26);
+  border-radius: 9px;
+  background: linear-gradient(160deg, rgba(43, 23, 16, 0.5), rgba(18, 9, 7, 0.6));
+  color: rgba(247, 236, 216, 0.5);
+  font-size: 12px;
+  line-height: 1.7;
+  text-align: center;
+  letter-spacing: 0.06em;
+}
+
 /* 照片按钮 */
 .photo-btn {
   position: relative;
@@ -399,6 +432,71 @@ button { font-family: inherit; }
   -webkit-line-clamp: 5;
   -webkit-box-orient: vertical;
   overflow: hidden;
+}
+
+/* ---------- 段落说明卡：每个部分开头一张，交代这一段讲了什么 ---------- */
+.part-card {
+  position: relative;
+  flex: none;
+  width: 330px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 10px;
+  padding: 26px 24px;
+  border-radius: var(--radius);
+  border: 1px solid rgba(233, 185, 73, 0.26);
+  background:
+    radial-gradient(130% 100% at 0% 0%, rgba(107, 63, 160, 0.42), transparent 62%),
+    linear-gradient(165deg, #2a1630 0%, #1a0d18 62%, #170a08 100%);
+  box-shadow: 0 18px 42px rgba(0, 0, 0, 0.45), inset 0 0 0 1px rgba(233, 185, 73, 0.07);
+}
+
+.part-card::before {
+  content: "";
+  position: absolute;
+  inset: 7px;
+  border: 1px dashed rgba(233, 185, 73, 0.22);
+  border-radius: 9px;
+  pointer-events: none;
+}
+
+.part-card-no {
+  position: relative;
+  z-index: 1;
+  font-family: var(--font-en);
+  font-size: 11px;
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+  color: var(--orange);
+}
+
+.part-card-title {
+  position: relative;
+  z-index: 1;
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: 20px;
+  line-height: 1.36;
+  letter-spacing: 0.03em;
+  color: var(--gold-soft);
+}
+
+.part-card-desc {
+  position: relative;
+  z-index: 1;
+  margin: 0;
+  font-size: 12.5px;
+  line-height: 1.85;
+  color: var(--cream-dim);
+}
+
+.part-card-meta {
+  position: relative;
+  z-index: 1;
+  font-size: 11px;
+  letter-spacing: 0.12em;
+  color: rgba(247, 236, 216, 0.45);
 }
 
 /* 时间线右端的收尾装饰 */
@@ -566,6 +664,17 @@ button { font-family: inherit; }
   color: var(--purple-soft);
   line-height: 1.25;
 }
+
+/* 弹窗顶上的段名：节目单上那一整串 Part 标题（卡片上只挂前半截） */
+.scene-act {
+  margin: 0 0 10px;
+  font-family: var(--font-en);
+  font-size: 11.5px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--orange);
+  opacity: 0.9;
+}
 .scene-desc {
   margin: 0 0 18px;
   font-size: 14.5px;
@@ -603,6 +712,10 @@ button { font-family: inherit; }
   .ticket { padding: 16px 16px 14px; }
   .ticket-no { font-size: 28px; }
   .ticket-title { font-size: 18px; }
+  .ticket-part { font-size: 9.5px; letter-spacing: 0.08em; }
+  .part-card { width: 272px; padding: 20px 18px; }
+  .part-card-title { font-size: 18px; }
+  .part-card-desc { font-size: 12px; line-height: 1.8; }
   .scene-thumb { width: 76px; height: 50px; }
 }
 

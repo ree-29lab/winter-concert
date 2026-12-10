@@ -1,7 +1,7 @@
-/* 查理和巧克力工厂 · 2005 电影剧情时间线 —— 内容数据（中英双语）
+/* 查理和巧克力工厂 · 学校冬季音乐会演出版 —— 19 场剧情导览（中英双语）
  * 这个文件整块就是一份 JSON：window.CCTF = { ... };
  * 用 04-editor 的可视化编辑器改，或直接手改这里都可以。
- * 原始资料：百度百科词条（电影），维基百科交叉参照。
+ * 段名照节目单原文；剧照对照表见 01-plot-site/PHOTO-MAP.md。
  */
 window.CCTF = {
   "UI": {
@@ -9,37 +9,37 @@ window.CCTF = {
       "langBadge": "中文",
       "switchTo": "EN",
       "title": "查理和巧克力工厂",
-      "titleEn": "",
-      "subtitle": "EAP AI Foundations.S",
-      "heroTag": "",
-      "hintScroll": "",
-      "hintPhoto": "",
-      "btnPrev": "上一幕",
-      "btnNext": "下一幕",
+      "titleEn": "Charlie and the Chocolate Factory",
+      "subtitle": "学校冬季音乐会舞台版 · 五个部分 · 19 场 · 全长约 67 分钟",
+      "heroTag": "Winter Concert · 2026",
+      "hintScroll": "左右拖动，或用 ← → 沿时间线翻看",
+      "hintPhoto": "点开照片，看这一场写了什么",
+      "btnPrev": "上一场",
+      "btnNext": "下一场",
       "close": "关闭",
-      "sceneSource": "",
-      "captionGeneric": "",
+      "sceneSource": "连排剧照 · 2026 年 12 月 9 日",
+      "captionGeneric": "连排现场",
       "captionGenericEn": "",
-      "footerTitle": "",
-      "footerText": ""
+      "footerTitle": "查理和巧克力工厂",
+      "footerText": "舞台版演出图文导览 · 五个部分 19 场 · 摄影与制作：十二年级 任昱桥"
     },
     "en": {
       "langBadge": "EN",
       "switchTo": "中文",
       "title": "Charlie and the Chocolate Factory",
-      "titleEn": "",
-      "subtitle": "EAP AI Foundations.S",
-      "heroTag": "",
-      "hintScroll": "",
-      "hintPhoto": "",
+      "titleEn": "Charlie and the Chocolate Factory",
+      "subtitle": "The HC Winter Concert stage production · five parts · 19 scenes · about 67 minutes",
+      "heroTag": "Winter Concert · 2026",
+      "hintScroll": "Drag sideways, or use ← → to move through the scenes",
+      "hintPhoto": "Click a photo to read what happens in that scene",
       "btnPrev": "Previous",
       "btnNext": "Next",
       "close": "Close",
-      "sceneSource": "",
-      "captionGeneric": "",
+      "sceneSource": "Rehearsal stills · 9 December 2026",
+      "captionGeneric": "Rehearsal",
       "captionGenericEn": "",
-      "footerTitle": "G12 Ree Ren",
-      "footerText": ""
+      "footerTitle": "Charlie and the Chocolate Factory",
+      "footerText": "A stage-production companion · 19 scenes · photographed and built by Ree Ren (G12)"
     }
   },
   "FILM": {
@@ -56,495 +56,555 @@ window.CCTF = {
     {
       "id": "n01",
       "no": "01",
-      "actZh": "第一幕 · 序幕",
-      "actEn": "Act I · Prologue",
-      "titleZh": "被禁糖的童年",
-      "titleEn": "A Childhood Without Sweets",
-      "textZh": "小威利·旺卡是牙医威尔伯的儿子：父亲禁止他吃糖，逼他整天戴牙套。压抑的童年，在他心里埋下了一个念头——总有一天，要造出全世界的糖果。",
-      "textEn": "Young Willy Wonka is the son of dentist Wilbur Wonka, who forbids him sweets and makes him wear braces. From that repressed childhood grows one stubborn idea: one day he will make the world's candy.",
-      "sceneZh": "电影以一段倒叙开场：冬夜，牙医诊所的灯还亮着，小威利被父亲按在椅子上检查牙齿、戴上牙套。父亲立下规矩：不许吃糖。威利把一心想尝的甜味藏进心里，直到离家出走那天才真正「吃」到糖。多年后，他建起了全世界最大的巧克力工厂。",
-      "sceneEn": "The film opens in flashback: a winter night, the dentist's office still lit, little Willy in the chair as his father checks his teeth and fits his braces. Sweets are banned. Willy buries his longing for sugar deep inside — until the day he runs away and finally tastes it. Years later he builds the greatest chocolate factory the world has ever seen.",
+      "actZh": "第一部分 · 旺卡的公告与金奖券热潮",
+      "actEn": "Part One · The Announcement & Golden Ticket Fever",
+      "titleZh": "开场：两个欧帕伦帕人",
+      "titleEn": "Two Oompa-Loompas Walk On",
+      "textZh": "一个嫌对方迟到，一个刚想起自己要上台——两个欧帕伦帕人抢着开了场。他们预告了五年级下周的《旺卡》前传，也把这晚的主题摆上桌：巧克力，还有选择。",
+      "textEn": "One is annoyed at the late arrival, one has only just remembered there is a show. They trail next week's G5 prequel, Wonka, and set the theme of the evening: chocolate, and choices.",
+      "sceneZh": "威利·旺卡的工厂大门关了很多年：没有访客、没有采访、没有参观，可每天早上，货架上照样出现新鲜的旺卡巧克力。然后某一天，全世界的电视节目同时中断——卡通停了、球赛停了，连天气预报都停了。",
+      "sceneEn": "Wonka's gates had been shut for years: no visitors, no interviews, no school trips. Yet fresh Wonka chocolate appeared in shops every morning. Then one day television stopped everywhere — cartoons, sport, even the weather report.",
       "imgs": [
         {
-          "src": "assets/img/scenes/n01_a.jpg",
-          "capZh": "威尔伯·旺卡（克里斯托弗·李 饰）与童年的威利",
-          "capEn": "Wilbur Wonka (Christopher Lee) and young Willy"
+          "src": "assets/img/scenes/s01_a.jpg",
+          "capZh": "两位欧帕伦帕人在「快来拿你的金奖券」店面前开场",
+          "capEn": "The two Oompa-Loompas open the show in front of the Wonka shopfront"
         },
         {
-          "src": "assets/img/scenes/n01_b.jpg",
-          "capZh": "《查理和巧克力工厂》剧照",
-          "capEn": "Still from Charlie and the Chocolate Factory"
-        },
-        {
-          "src": "assets/img/scenes/n01_c.jpg",
-          "capZh": "《查理和巧克力工厂》剧照",
-          "capEn": "Still from Charlie and the Chocolate Factory"
+          "src": "assets/img/scenes/s01_b.jpg",
+          "capZh": "全场列队，两位主持持麦在台前带节奏",
+          "capEn": "The company lines up while the two hosts hold the front of the stage"
         }
       ]
     },
     {
       "id": "n02",
       "no": "02",
-      "actZh": "第一幕 · 序幕",
-      "actEn": "Act I · Prologue",
-      "titleZh": "十五年闭门的旺卡工厂",
-      "titleEn": "Fifteen Years Behind Closed Gates",
-      "textZh": "旺卡巧克力工厂由旺卡一人掌管，是全世界最大的巧克力工厂；可十五年前工厂大门紧锁，再没有任何工人进出，只有浓郁的巧克力香从墙内飘出。旺卡牌巧克力依旧销往世界各地。",
-      "textEn": "The world's largest chocolate factory belongs to one man, Willy Wonka. Fifteen years ago its gates locked and no worker has been seen since — yet rich chocolate scent still drifts over the walls, and Wonka bars keep reaching shops everywhere.",
-      "sceneZh": "从巴克特家的窗口就能望见那座神秘的工厂：高墙、烟囱、日夜不熄的灯火，却不见一个人影。夜里，机器的轰鸣与巧克力的甜香一起飘进小巷。这十五年里，没有人知道工厂里发生了什么——除了旺卡本人。",
-      "sceneEn": "From the Bucket house you can see the mysterious factory: high walls, chimneys, lights burning day and night, and not a soul in sight. At night the hum of machines and the smell of chocolate drift into the lanes. For fifteen years no one has known what happens inside — no one but Wonka.",
+      "actZh": "第一部分 · 旺卡的公告与金奖券热潮",
+      "actEn": "Part One · The Announcement & Golden Ticket Fever",
+      "titleZh": "全球新闻：旺卡的公告",
+      "titleEn": "BBTV News: Wonka's Announcement",
+      "textZh": "BBTV 新闻主播克里斯托弗·克拉克接到一段旺卡寄来的录像：六张金奖券藏在六块普通旺卡巧克力的包装纸下，每位获奖者可以带一位大人进厂。",
+      "textEn": "BBTV anchor Christopher Clark has a recording from Wonka himself: six Golden Tickets are hidden under the wrappers of six ordinary Wonka Bars, and each winner may bring one adult.",
+      "sceneZh": "录像里的旺卡先确认「小红灯亮了没有」，再宣布工厂开门、他亲自当导游，临走还回头补一句「别把奖券吃了」。新闻末尾顺带公布：旺卡巧克力广告大赛同时开跑，赢的人能拿到一整卡车的巧克力。",
+      "sceneEn": "On the recording Wonka first checks whether the little red light is on, then announces that the gates will open and that he will guide the tour himself — and returns to add, do not eat the ticket. The bulletin closes with a second announcement: the Wonka Bar Commercial Contest is open, and a truckload of chocolate is waiting.",
       "imgs": [
         {
-          "src": "assets/img/scenes/n02_a.jpg",
-          "capZh": "威利·旺卡（约翰尼·德普 饰）",
-          "capEn": "Willy Wonka (Johnny Depp)"
-        },
-        {
-          "src": "assets/img/scenes/n02_b.jpg",
-          "capZh": "威利·旺卡（约翰尼·德普 饰）",
-          "capEn": "Willy Wonka (Johnny Depp)"
-        },
-        {
-          "src": "assets/img/scenes/n02_c.jpg",
-          "capZh": "威利·旺卡（约翰尼·德普 饰）",
-          "capEn": "Willy Wonka (Johnny Depp)"
+          "src": "assets/img/scenes/s02_a.jpg",
+          "capZh": "背景大屏上整墙各国报纸——「旺卡藏了六张金奖券」",
+          "capEn": "The video wall of world newspapers: WONKA HIDES SIX GOLDEN TICKETS"
         }
       ]
     },
     {
       "id": "n03",
       "no": "03",
-      "actZh": "第一幕 · 序幕",
-      "actEn": "Act I · Prologue",
-      "titleZh": "卷心菜汤里的一家人",
-      "titleEn": "Cabbage Soup and a Close-Knit Family",
-      "textZh": "查理·巴克特与父母、四位祖父母共七口人挤在一栋摇摇欲坠的小木屋里，每晚的晚餐都是卷心菜汤；但一家人互相扶持，其乐融融。从他们家的窗口，正对着那座神秘的旺卡工厂。",
-      "textEn": "Charlie Bucket lives with his parents and four grandparents — seven people in one crooked little shack. Dinner is cabbage soup every night, but the family looks after each other with warmth. And their window looks straight at the mysterious Wonka factory.",
-      "sceneZh": "巴克特家的房子歪歪斜斜，四个祖父母都睡在同一张床上，靠一台老电视打发日子。查理每天放学回来都会先去看望他们，讲工厂的新闻给他们听；虽然穷得连一块巧克力都要攒上一年才买得起，一家人的笑声却从不缺席。",
-      "sceneEn": "The Bucket house leans, and the four grandparents share a single bed, passing the days around an old TV. Every afternoon Charlie comes home to visit them and share the factory news. They can afford one chocolate bar a year, yet there is never a shortage of laughter.",
+      "actZh": "第一部分 · 旺卡的公告与金奖券热潮",
+      "actEn": "Part One · The Announcement & Golden Ticket Fever",
+      "titleZh": "操场：旺卡广告",
+      "titleEn": "The Playground Commercial",
+      "textZh": "操场上两拨人各忙各的：奥莉维亚指挥五个女生拼出一个大大的「W」，为的是赢一整卡车的巧克力；男生在旁边打球，威廉突然冲上台，举着一块刚买的旺卡巧克力。",
+      "textEn": "Two groups share the playground: Olivia drills five girls into one giant W for the truckload-of-chocolate contest, while the boys play basketball — until William charges in with a Wonka bar.",
+      "sceneZh": "威廉说「这块里可能有金奖券」；女生们嘴上说不稀罕，可他一转身，她们集体破功。最后全场齐喊「拆开它」，威廉把巧克力举过头喊出「金奖券狂热」——这一场他并没有真拆开，也没有中奖。",
+      "sceneEn": "William charges on stage holding the Wonka bar he has just bought, insisting that this one might have the Golden Ticket inside; the girls pretend not to care and drop the act the moment his back is turned. The playground chants open it, and he lifts the bar overhead to shout GOLDEN TICKET FEVER — the bar is never opened, and he has not won anything.",
       "imgs": [
         {
-          "src": "assets/img/scenes/n03_a.jpg",
-          "capZh": "查理·巴克特（弗莱迪·海默 饰）",
-          "capEn": "Charlie Bucket (Freddie Highmore)"
+          "src": "assets/img/scenes/s03_a.jpg",
+          "capZh": "五个女生举牌拼出 W-O-N-K-A",
+          "capEn": "Five girls spelling W-O-N-K-A with cards"
         },
         {
-          "src": "assets/img/scenes/n03_b.jpg",
-          "capZh": "巴克特一家",
-          "capEn": "The Bucket family"
+          "src": "assets/img/scenes/s03_b.jpg",
+          "capZh": "威廉把刚买的旺卡巧克力举给女生看，男生抱着篮球围上来",
+          "capEn": "William holds up the Wonka bar while the boys crowd in with a basketball"
         },
         {
-          "src": "assets/img/scenes/n03_c.jpg",
-          "capZh": "《查理和巧克力工厂》剧照",
-          "capEn": "Still from Charlie and the Chocolate Factory"
+          "src": "assets/img/scenes/s03_c.jpg",
+          "capZh": "巧克力高举过头，整个操场一起起哄",
+          "capEn": "The bar goes overhead and the whole playground erupts"
         }
       ]
     },
     {
       "id": "n04",
       "no": "04",
-      "actZh": "第二幕 · 金券热潮",
-      "actEn": "Act II · The Golden Tickets",
-      "titleZh": "五张金券的告示",
-      "titleEn": "Five Golden Tickets",
-      "textZh": "旺卡宣布：五张金券藏在旺卡巧克力的包装纸里，抢到的五个孩子可以参观工厂，还能得到够吃一辈子的糖果。全世界立刻陷入购买狂潮，媒体争相报道。",
-      "textEn": "Wonka announces that five Golden Tickets are hidden inside Wonka bar wrappers. The five finders will tour the factory and receive a lifetime supply of chocolate. The world goes mad for Wonka bars overnight.",
-      "sceneZh": "消息一出，全世界的孩子都涌向商店。巧克力被成箱抢购，广播里不断插播最新的「中奖者」新闻。对巴克特家来说，这更像是别人的故事——一连串的幸运儿登上了报纸头版。",
-      "sceneEn": "The news sends children everywhere stampeding to shops. Wonka bars are cleared from shelves in crates, and radio bulletins track each lucky finder. For the Buckets it reads like someone else's story — as winner after winner makes the front pages.",
+      "actZh": "第一部分 · 旺卡的公告与金奖券热潮",
+      "actEn": "Part One · The Announcement & Golden Ticket Fever",
+      "titleZh": "金奖券之舞",
+      "titleEn": "The Golden Ticket Dance",
+      "textZh": "九年级舞蹈团把「金奖券热」跳成一支舞：三分钟，定格、掌声、退场，一气呵成。",
+      "textEn": "The G9 dance ensemble turns Golden Ticket fever into a three-minute number: final pose, applause, clean exit.",
+      "sceneZh": "音乐提示是「金奖券之舞」。舞者一排排推进、张开手臂，背景屏上是满天飞的旺卡包装纸；最后一个定格落定，掌声起来，按排练好的提示退场，舞台交给下一场。",
+      "sceneEn": "Cued as GOLDEN TICKET DANCE, the ensemble pushes forward in lines with arms wide while the screen fills with flying Wonka wrappers. The final pose lands, the applause comes, and they exit on the rehearsed cue.",
       "imgs": [
         {
-          "src": "assets/img/scenes/n04_a.jpg",
-          "capZh": "威利·旺卡（约翰尼·德普 饰）",
-          "capEn": "Willy Wonka (Johnny Depp)"
-        },
-        {
-          "src": "assets/img/scenes/n04_b.jpg",
-          "capZh": "威利·旺卡（约翰尼·德普 饰）",
-          "capEn": "Willy Wonka (Johnny Depp)"
-        },
-        {
-          "src": "assets/img/scenes/n04_c.jpg",
-          "capZh": "威利·旺卡（约翰尼·德普 饰）",
-          "capEn": "Willy Wonka (Johnny Depp)"
+          "src": "assets/img/scenes/s04_a.jpg",
+          "capZh": "九年级舞蹈团，背景是铺满整屏的旺卡包装",
+          "capEn": "The G9 ensemble against a wall of Wonka wrappers"
         }
       ]
     },
     {
       "id": "n05",
       "no": "05",
-      "actZh": "第二幕 · 金券热潮",
-      "actEn": "Act II · The Golden Tickets",
-      "titleZh": "第一张金券 · 奥古斯特斯",
-      "titleEn": "First Ticket: Augustus Gloop",
-      "textZh": "第一张金券来自德国肉店老板的儿子奥古斯特斯·格卢普——一个贪吃到每天零食不断的胖男孩。他在狂吃巧克力时意外吃出了金券，被媒体簇拥着进了城。",
-      "textEn": "The first Golden Ticket goes to Augustus Gloop, a butcher's son from Germany — a boy who eats chocolate bars nonstop. He finds his ticket mid-binge and is paraded into town by the press.",
-      "sceneZh": "记者们挤在格卢普家的小店门口，闪光灯亮成一片。奥古斯特斯的父母笑得合不拢嘴，记者问他拿金券想干什么，他嘴里还塞着巧克力。人群欢腾，而他只顾着吃。",
-      "sceneEn": "Reporters crowd the door of the Gloop family shop, flashes popping. Augustus's parents beam; asked what he'll do with the ticket, Augustus answers around a mouthful of chocolate. The crowd cheers — he just keeps eating.",
+      "actZh": "第二部分 · 认识金奖券得主",
+      "actEn": "Part Two · Meet the Winners",
+      "titleZh": "奥古斯都的采访",
+      "titleEn": "Augustus's Interview",
+      "textZh": "第一位获奖者：贪吃的奥古斯都·格鲁普。他抱着一大桶巧克力受访，记者问业余时间做什么——吃巧克力；问进厂最想做什么——还是吃巧克力。",
+      "textEn": "The first winner: Augustus Gloop. Asked what he was doing when he found the ticket, he answers around a mouthful of chocolate — eating chocolate.",
+      "sceneZh": "母亲格鲁普太太强调他从不让食物浪费、「吃饭从来不闹」，还催记者快点收工——快到他的午饭时间了。采访从头到尾，他手上那桶巧克力没停过。",
+      "sceneEn": "Mrs. Gloop insists he never lets food go to waste and never makes a fuss at mealtimes, then asks the reporter to wrap up — it is nearly time for his lunch. Asked what he most wants inside the factory, Augustus answers: eating chocolate. The bucket never leaves his hands.",
       "imgs": [
         {
-          "src": "assets/img/scenes/n05_a.jpg",
-          "capZh": "奥古斯特斯·格卢普（菲利普·韦格拉茨 饰）",
-          "capEn": "Augustus Gloop (Philip Wiegratz)"
-        },
-        {
-          "src": "assets/img/scenes/n05_b.jpg",
-          "capZh": "奥古斯特斯·格卢普（菲利普·韦格拉茨 饰）",
-          "capEn": "Augustus Gloop (Philip Wiegratz)"
-        },
-        {
-          "src": "assets/img/scenes/n05_c.jpg",
-          "capZh": "《查理和巧克力工厂》剧照",
-          "capEn": "Still from Charlie and the Chocolate Factory"
+          "src": "assets/img/scenes/s05_a.jpg",
+          "capZh": "奥古斯都、格鲁普太太与记者，背景是厨房与满桌食物",
+          "capEn": "Augustus, Mrs. Gloop and the Reporter against a kitchen full of food"
         }
       ]
     },
     {
       "id": "n06",
       "no": "06",
-      "actZh": "第二幕 · 金券热潮",
-      "actEn": "Act II · The Golden Tickets",
-      "titleZh": "第二张金券 · 薇露卡",
-      "titleEn": "Second Ticket: Veruca Salt",
-      "textZh": "英国富商之女薇露卡·索尔特想要金券，父亲就发动自家工厂的工人日夜不停地拆巧克力，直到帮她拆出一张。被惯坏的骄纵，让一切都顺理成章。",
-      "textEn": "Veruca Salt, a rich Englishman's daughter, demands a Golden Ticket. Her father sets his own factory workers unwrapping chocolate around the clock until one turns up. Spoiled to the bone, she gets her way.",
-      "sceneZh": "薇露卡家的车间里，工人们像流水线一样拆着巧克力，包装纸堆成小山。薇露卡站在桌上又唱又跳，父亲在旁赔笑。只要她想要，没有什么得不到——金券也不例外。",
-      "sceneEn": "In the Salt family's packing hall, workers unwrap chocolate on a conveyor line, wrappers piling into hills. Veruca sings and dances on a table while her father smiles along. Whatever she wants, she gets — tickets included.",
+      "actZh": "第二部分 · 认识金奖券得主",
+      "actEn": "Part Two · Meet the Winners",
+      "titleZh": "迈克的采访",
+      "titleEn": "Mike's Interview",
+      "textZh": "第二位：电玩迷迈克·蒂维。记者提问他不抬头，全程只蹦「左！」「让开！」——嫌记者挡着屏幕；他父亲约翰·蒂维顺势抢镜，推销自家「牛仔电视」。",
+      "textEn": "Second: video-game obsessive Mike Teavee. He never looks up, offering only Left and Move to get the reporter out of his line of sight, while his father John Teavee seizes the moment to sell Cowboy TV.",
+      "sceneZh": "整段采访他都在掌机上，父亲把牛仔电视的广告词喊完（什么电视都买得到、保证最低价），还把麦克风往儿子嘴边凑。最后记者只能收场：我们的获奖者现在……有点忙。",
+      "sceneEn": "He plays throughout while his father delivers the entire Cowboy TV pitch — any TV you want, best price guaranteed — and pushes the microphone at his son. The reporter finally concedes that the ticket winner is a little occupied at the moment.",
       "imgs": [
         {
-          "src": "assets/img/scenes/n06_a.jpg",
-          "capZh": "薇露卡·索尔特（朱莉亚·温特 饰）",
-          "capEn": "Veruca Salt (Julia Winter)"
+          "src": "assets/img/scenes/s06_a.jpg",
+          "capZh": "牛仔电视店面背景前：记者、约翰·蒂维与迈克",
+          "capEn": "The Reporter, John Teavee and Mike in front of the Cowboy TV storefront"
         },
         {
-          "src": "assets/img/scenes/n06_b.jpg",
-          "capZh": "薇露卡·索尔特（朱莉亚·温特 饰）",
-          "capEn": "Veruca Salt (Julia Winter)"
-        },
-        {
-          "src": "assets/img/scenes/n06_c.jpg",
-          "capZh": "薇露卡·索尔特（朱莉亚·温特 饰）",
-          "capEn": "Veruca Salt (Julia Winter)"
+          "src": "assets/img/scenes/s06_b.jpg",
+          "capZh": "迈克全程盯着掌机，一眼都没抬",
+          "capEn": "Mike never looks up from the handheld"
         }
       ]
     },
     {
       "id": "n07",
       "no": "07",
-      "actZh": "第二幕 · 金券热潮",
-      "actEn": "Act II · The Golden Tickets",
-      "titleZh": "第三张金券 · 紫罗兰",
-      "titleEn": "Third Ticket: Violet Beauregarde",
-      "textZh": "来自亚特兰大的紫罗兰是嚼口香糖世界纪录保持者（一块嚼了三个月），也是空手道冠军。记者会上她一边嚼着口香糖，一边宣布金券非她莫属——而金券真的在她手里。",
-      "textEn": "Violet Beauregarde of Atlanta holds the world record for gum-chewing (one piece, three months) and is a karate champion. At her press conference she chews and declares the prize is hers — and she already has the ticket.",
-      "sceneZh": "家门口的记者会上，母亲骄傲地讲解女儿如何「样样第一」；紫罗兰嚼着口香糖打断记者，熟练地展示她的金券。人群沸腾，她满脸写着「这本来就是我应得的」。",
-      "sceneEn": "At the press conference outside her home, Violet's mother proudly lists how her daughter wins at everything; Violet cuts in, chewing, and shows off the ticket with practised ease. The crowd roars — and her face says she expected nothing less.",
+      "actZh": "第二部分 · 认识金奖券得主",
+      "actEn": "Part Two · Meet the Winners",
+      "titleZh": "维奥莱特的采访",
+      "titleEn": "Violet's Interview",
+      "textZh": "第三位：维奥莱特·博雷加德。她宣称自己在每一件事上都是冠军，还当场展示那块嚼了三个月的口香糖。",
+      "textEn": "Third: Violet Beauregarde, champion at everything, who demonstrates the same piece of gum she has chewed for three months.",
+      "sceneZh": "父亲山姆在旁补充战绩：比赛、竞速、锦标赛，你说得出的她都能赢。记者问她进厂想做什么，她说要做一件从来没有人做过的事——那块口香糖，她也没打算换。",
+      "sceneEn": "Her father Sam supplies the trophy list. Asked what she wants inside the factory, she says she means to do something nobody has ever done — and she has no plans to retire the gum.",
       "imgs": [
         {
-          "src": "assets/img/scenes/n07_a.jpg",
-          "capZh": "紫罗兰面对媒体",
-          "capEn": "Violet faces the press"
-        },
-        {
-          "src": "assets/img/scenes/n07_b.jpg",
-          "capZh": "紫罗兰面对媒体",
-          "capEn": "Violet faces the press"
-        },
-        {
-          "src": "assets/img/scenes/n07_c.jpg",
-          "capZh": "紫罗兰面对媒体",
-          "capEn": "Violet faces the press"
+          "src": "assets/img/scenes/s07_a.jpg",
+          "capZh": "维奥莱特与父亲穿同款运动套装，背景是「金奖券得主之家」",
+          "capEn": "Violet and her father in matching tracksuits outside the winner's home"
         }
       ]
     },
     {
       "id": "n08",
       "no": "08",
-      "actZh": "第二幕 · 金券热潮",
-      "actEn": "Act II · The Golden Tickets",
-      "titleZh": "第四张金券 · 迈克",
-      "titleEn": "Fourth Ticket: Mike Teavee",
-      "textZh": "电玩迷迈克·蒂维对巧克力毫无兴趣，却精确算出了金券可能出现的时间与地点，算准一次就出手，一次就拿到了金券。",
-      "textEn": "Video-game fanatic Mike Teavee cares nothing for chocolate, but he calculates exactly when and where Golden Tickets will show up — buys once, and wins.",
-      "sceneZh": "迈克家的客厅里，电视屏幕闪着游戏画面。面对记者提问，他眼睛都没离开屏幕，一口报出金券「应该」出现的日期与地点。几小时后，新闻里出现了他的名字——他一次就买中了。",
-      "sceneEn": "In the Teavee living room, the TV flickers with a game. Mike barely looks up from the screen as he rattles off the dates and places a ticket should surface. Hours later his name is on the news — one bar, one win.",
+      "actZh": "第二部分 · 认识金奖券得主",
+      "actEn": "Part Two · Meet the Winners",
+      "titleZh": "双胞胎的采访",
+      "titleEn": "The Twins' Interview",
+      "textZh": "最后两张奖券被一对姐妹同时拿到：薇露卡和薇薇安。采访从头到尾都在争——谁先拿到、谁的更亮、谁在学谁。",
+      "textEn": "The last two tickets go to a pair of sisters, Veruca and Vivienne — and the whole interview is an argument over who found theirs first, whose is brighter, who is copying whom.",
+      "sceneZh": "母亲索尔特太太说得理直气壮：家里工厂已经停产，工人们日夜不停地拆巧克力找奖券；女儿要什么，她就给什么。记者最后只能挂着笑收场。",
+      "sceneEn": "Mrs. Salt explains, without a flicker of doubt, that production at their factories stopped so the workers could unwrap chocolate until the tickets turned up. Whatever the girls want, they get.",
       "imgs": [
         {
-          "src": "assets/img/scenes/n08_a.jpg",
-          "capZh": "迈克·蒂维（乔丹·弗雷 饰）",
-          "capEn": "Mike Teavee (Jordan Fry)"
-        },
-        {
-          "src": "assets/img/scenes/n08_b.jpg",
-          "capZh": "迈克·蒂维（乔丹·弗雷 饰）",
-          "capEn": "Mike Teavee (Jordan Fry)"
-        },
-        {
-          "src": "assets/img/scenes/n08_c.jpg",
-          "capZh": "《查理和巧克力工厂》剧照",
-          "capEn": "Still from Charlie and the Chocolate Factory"
+          "src": "assets/img/scenes/s08_a.jpg",
+          "capZh": "索尔特太太与两个女儿，别墅背景",
+          "capEn": "Mrs. Salt and her two daughters outside the family mansion"
         }
       ]
     },
     {
       "id": "n09",
       "no": "09",
-      "actZh": "第二幕 · 金券热潮",
-      "actEn": "Act II · The Golden Tickets",
-      "titleZh": "第五张金券 · 查理",
-      "titleEn": "Fifth Ticket: Charlie Bucket",
-      "textZh": "前四张金券都有了主人。查理在雪地里捡到一张被半埋的纸币，跑去最近的商店买了一块旺卡巧克力——拆开包装，里面躺着最后一张金券！约瑟夫爷爷从病床上跳下来，穿着睡衣跳起了胜利舞。",
-      "textEn": "Four tickets have found their owners. Charlie finds a half-buried banknote in the snow, buys a Wonka bar at the nearest shop — and inside lies the fifth, final Golden Ticket. Grandfather Joe leaps out of bed and dances a victory jig in his pyjamas.",
-      "sceneZh": "查理攥着金券跑回家，还没进门就喊出声来。卧床十几年的约瑟夫爷爷把被子一掀，踩到地上，在小小的房间里跳起了滑稽的胜利舞；全家人围过来，又哭又笑。这一刻，破木屋里比任何宫殿都热闹。",
-      "sceneEn": "Charlie runs home with the ticket and bursts through the door shouting. Grandpa Joe throws back the covers, takes his first steps in decades and dances a comical victory jig in the tiny room while the whole family gathers round, laughing and crying. For a moment the crooked shack outshines any palace.",
+      "actZh": "第三部分 · 查理的金奖券",
+      "actEn": "Part Three · Meet Charlie",
+      "titleZh": "查理生日",
+      "titleEn": "Charlie's Birthday",
+      "textZh": "查理生日。全家省了一整年，只为他买一块旺卡巧克力；而此时外面只剩最后一张金奖券还没被找到。",
+      "textEn": "Charlie's birthday. The family saved all year for one Wonka bar; out in the world, five tickets have been found and only one is left.",
+      "sceneZh": "一家人唱生日歌、让他许愿，奶奶还警告他别把愿望说出口——「我们买不起」。查理拆开巧克力，里面没有奖券；他没抱怨，把巧克力掰开分给每个人。",
+      "sceneEn": "They sing and he makes a wish, and Grandma Josephine warns him not to say it out loud: we cannot afford it. Charlie opens the bar — no ticket. He does not complain; he breaks the chocolate and shares it out.",
       "imgs": [
         {
-          "src": "assets/img/scenes/n09_a.jpg",
-          "capZh": "查理·巴克特（弗莱迪·海默 饰）",
-          "capEn": "Charlie Bucket (Freddie Highmore)"
+          "src": "assets/img/scenes/s09_a.jpg",
+          "capZh": "巴克特家的破屋布景，电视机放在台口",
+          "capEn": "The Bucket home set, with the television on the floor"
         },
         {
-          "src": "assets/img/scenes/n09_b.jpg",
-          "capZh": "《查理和巧克力工厂》剧照",
-          "capEn": "Still from Charlie and the Chocolate Factory"
-        },
-        {
-          "src": "assets/img/scenes/n09_c.jpg",
-          "capZh": "《查理和巧克力工厂》剧照",
-          "capEn": "Still from Charlie and the Chocolate Factory"
+          "src": "assets/img/scenes/s09_b.jpg",
+          "capZh": "查理与母亲",
+          "capEn": "Charlie and his mother"
         }
       ]
     },
     {
       "id": "n10",
       "no": "10",
-      "actZh": "第三幕 · 工厂奇遇",
-      "actEn": "Act III · Inside the Factory",
-      "titleZh": "走进旺卡的工厂",
-      "titleEn": "Entering Wonka's World",
-      "textZh": "五个孩子与陪同的家人走进工厂：巧克力瀑布飞流直下，棕色巧克力河上漂着龙头船，糖果草地上长满糖果，牛奶糖满山遍野；而厂里的工人，是从蛮荒丛林来的奥帕·伦帕人。查理由约瑟夫爷爷陪同。",
-      "textEn": "The five children and their companions step inside: a chocolate waterfall thunders down, a swan boat waits on the brown chocolate river, candy grass grows lush, and the factory's workers are Oompa-Loompas from a far jungle. Charlie is accompanied by Grandpa Joe.",
-      "sceneZh": "大门在身后合拢。旺卡一身紫衣站在巧克力学瀑布旁，嗓音轻快得近乎古怪；参观者沿着河岸往前走，脚下的草地是甜的，空气里全是可可的香味。奥帕·伦帕人从丛林深处探出头来，小声议论着这群闯入者。",
-      "sceneEn": "The gates close behind them. Wonka, all in purple, stands beside the chocolate waterfall, his voice light and a little uncanny. The visitors walk the riverbank: the grass is sweet underfoot, the air thick with cocoa. The Oompa-Loompas peer from the jungle, whispering about the intruders.",
+      "actZh": "第三部分 · 查理的金奖券",
+      "actEn": "Part Three · Meet Charlie",
+      "titleZh": "糖果店",
+      "titleEn": "The Candy Shop",
+      "textZh": "糖果店里旺卡巧克力已经售罄，孩子们改抢新到的酸糖。人都走了，查理留下来和老板娘萨默女士说了几句话——连一颗糖他都不肯白拿。",
+      "textEn": "The candy shop sells out of sour drops, and the children are told the Wonka bars are gone. When they leave, Charlie stays to talk to Ms. Summer.",
+      "sceneZh": "他说昨天生日得到一块旺卡巧克力，那是全家省了一整年的钱买的，回去分给了每个人；他还提到爷爷一辈子的心愿就是走进这座工厂。萨默女士听完，从柜台下拿出一块「大概漏掉了」的旺卡巧克力塞给他——查理拆开，里面是最后一张金奖券。",
+      "sceneEn": "The bar he had for his birthday, he says, took his family a whole year of saving, and they shared it after supper; his grandfather has dreamed of this factory all his life. She reaches under the counter for one bar that must have been missed — and inside is the last Golden Ticket.",
       "imgs": [
         {
-          "src": "assets/img/scenes/n10_a.jpg",
-          "capZh": "巧克力河与瀑布",
-          "capEn": "The chocolate river and waterfall"
+          "src": "assets/img/scenes/s10_a.jpg",
+          "capZh": "孩子们围着红绒桌抢酸糖",
+          "capEn": "The children mob the candy counter"
         },
         {
-          "src": "assets/img/scenes/n10_b.jpg",
-          "capZh": "《查理和巧克力工厂》剧照",
-          "capEn": "Still from Charlie and the Chocolate Factory"
+          "src": "assets/img/scenes/s10_b.jpg",
+          "capZh": "人都走了，查理一个人留在店里",
+          "capEn": "Charlie alone in the shop after the others have gone"
         },
         {
-          "src": "assets/img/scenes/n10_c.jpg",
-          "capZh": "《查理和巧克力工厂》剧照",
-          "capEn": "Still from Charlie and the Chocolate Factory"
+          "src": "assets/img/scenes/s10_c.jpg",
+          "capZh": "他拆开那块「漏网」的旺卡巧克力",
+          "capEn": "He opens the bar that was missed"
         }
       ]
     },
     {
       "id": "n11",
       "no": "11",
-      "actZh": "第三幕 · 工厂奇遇",
-      "actEn": "Act III · Inside the Factory",
-      "titleZh": "巧克力河 · 奥古斯特斯出局",
-      "titleEn": "Augustus Falls in the River",
-      "textZh": "在巧克力河边，奥古斯特斯忍不住俯身偷喝河里的巧克力，整个人栽进河里，被巨大的玻璃吸管吸走、送进了加工车间。第一个孩子出局。",
-      "textEn": "At the chocolate river, Augustus cannot resist leaning in to drink — and topples into the river. A giant glass pipe sucks him up and carries him off to the processing room. The first child is out.",
-      "sceneZh": "所有人还没来得及拦住，奥古斯特斯已经滑进河里，在巧克力浆里扑腾。旺卡平静地按下一个按钮，一根巨大的吸管从水里升起，把他整个吸了进去。奥帕·伦帕人随即唱着歌涌出来，通报「又少了一个」。",
-      "sceneEn": "Before anyone can stop him, Augustus slides into the river and flounders in the chocolate. Wonka calmly presses a button; a giant pipe rises from the depths and pulls him in whole. The Oompa-Loompas troop out singing their report: one more gone.",
+      "actZh": "第三部分 · 查理的金奖券",
+      "actEn": "Part Three · Meet Charlie",
+      "titleZh": "《我有金奖券》",
+      "titleEn": "“I've Got a Golden Ticket”",
+      "textZh": "查理跑回家报喜，全家和合唱团一起唱起《我有金奖券》。这是全剧最亮的一段：破屋子比任何宫殿都热闹。",
+      "textEn": "Charlie runs home and the family, with the celebration chorus, breaks into I've Got a Golden Ticket — the loudest, brightest moment of the show.",
+      "sceneZh": "卧床多年的乔爷爷掀开被子站起来，跟着又唱又跳；母亲、父亲、奶奶都围上来。最后全场站成一排举起手，把这首歌唱到顶。",
+      "sceneEn": "Grandpa Joe throws off the covers and gets to his feet, singing and dancing, while Mother, Father and Grandma close in around them. The company ends in a line, arms up, at full voice.",
       "imgs": [
         {
-          "src": "assets/img/scenes/n11_a.jpg",
-          "capZh": "巧克力河与瀑布",
-          "capEn": "The chocolate river and waterfall"
+          "src": "assets/img/scenes/s11_a.jpg",
+          "capZh": "查理捧着奖券跑回家",
+          "capEn": "Charlie runs home with the ticket"
         },
         {
-          "src": "assets/img/scenes/n11_b.jpg",
-          "capZh": "《查理和巧克力工厂》剧照",
-          "capEn": "Still from Charlie and the Chocolate Factory"
-        },
-        {
-          "src": "assets/img/scenes/n11_c.jpg",
-          "capZh": "《查理和巧克力工厂》剧照",
-          "capEn": "Still from Charlie and the Chocolate Factory"
+          "src": "assets/img/scenes/s11_b.jpg",
+          "capZh": "全家与合唱团齐唱，台唇挂着冬季音乐会横幅",
+          "capEn": "The family and chorus at full voice under the WINTER CONCERT banner"
         }
       ]
     },
     {
       "id": "n12",
       "no": "12",
-      "actZh": "第三幕 · 工厂奇遇",
-      "actEn": "Act III · Inside the Factory",
-      "titleZh": "口香糖房 · 紫罗兰变身",
-      "titleEn": "Violet Becomes a Blueberry",
-      "textZh": "旺卡演示一种还没调试好的「三餐口香糖」，紫罗兰抢来尝了一口——嘴里尝到烤牛肉、烤土豆与蓝莓派的味道后，她的皮肤变蓝、身体迅速膨胀，变成了一颗巨大的蓝莓。",
-      "textEn": "Wonka demonstrates an unfinished three-course gum. Violet grabs and chews it — tasting roast beef, baked potato and blueberry pie — then her skin turns blue and she swells rapidly into a giant blueberry.",
-      "sceneZh": "发明室里，旺卡从实验台上取下一小片口香糖，话没说完就被紫罗兰抢了过去。她得意地嚼着，向众人报出每一道「菜」；下一秒，她的脸开始泛蓝，身体像气球一样鼓起来。旺卡让人把她送去榨汁间，奥帕·伦帕人又唱了起来。",
-      "sceneEn": "In the Inventing Room Wonka lifts a strip of gum from the bench, but before he can finish talking Violet snatches it and chews, proudly announcing each course as it comes. The next second her face turns blue and she swells like a balloon. Wonka sends her to the juicing room, and the Oompa-Loompas sing again.",
+      "actZh": "第四部分 · 工厂之旅",
+      "actEn": "Part Four · The Factory Tour",
+      "titleZh": "工厂门口：验票入厂",
+      "titleEn": "Live at the Gates",
+      "textZh": "工厂门口。记者阿曼达在外场直播，粉丝挤在栅栏前；旺卡在一片欢呼里走出来，先收票，再立规矩。",
+      "textEn": "Outside the gates: reporter Amanda goes live, fans crowd the railings, and Wonka steps out into the cheers — tickets first, rules second.",
+      "sceneZh": "各家自报家门：维奥莱特的父亲山姆、索尔特太太说家里工厂为找奖券停了产、约翰·蒂维自称牛仔电视的老板，迈克只回一句「不能暂停」。只有查理说的是「谢谢您邀请我们」，还介绍了乔爷爷。旺卡最后提醒：待在一起、手别乱碰，我说「别碰」就听着。",
+      "sceneEn": "Each family introduces itself: Violet's father Sam, Mrs. Salt explaining that her factories stopped production to hunt tickets, John Teavee announcing himself as CEO of Cowboy TV — while Mike can only say he cannot pause. Charlie is the one who says thank you for inviting us, and introduces Grandpa Joe. Wonka's parting instruction: stay together, keep your hands to yourselves, and when I say do not touch — listen.",
       "imgs": [
         {
-          "src": "assets/img/scenes/n12_a.jpg",
-          "capZh": "紫罗兰尝试三餐口香糖",
-          "capEn": "Violet tries the three-course gum"
+          "src": "assets/img/scenes/s12_a.jpg",
+          "capZh": "两位主持换上欧帕伦帕人扮相在台前串场",
+          "capEn": "The two hosts in Oompa-Loompa costume, holding the front of the stage"
         },
         {
-          "src": "assets/img/scenes/n12_b.jpg",
-          "capZh": "紫罗兰尝试三餐口香糖",
-          "capEn": "Violet tries the three-course gum"
+          "src": "assets/img/scenes/s12_b.jpg",
+          "capZh": "巨型 W 铁门前的全阵容",
+          "capEn": "The full company before the giant W gates"
         },
         {
-          "src": "assets/img/scenes/n12_c.jpg",
-          "capZh": "紫罗兰在发明室中",
-          "capEn": "Violet in the Inventing Room"
+          "src": "assets/img/scenes/s12_c.jpg",
+          "capZh": "旺卡（红丝绒长外套、手杖）与维奥莱特一家",
+          "capEn": "Wonka, crimson coat and cane, with Violet's family"
+        },
+        {
+          "src": "assets/img/scenes/s12_d.jpg",
+          "capZh": "查理把奖券交给旺卡",
+          "capEn": "Charlie hands over his ticket"
         }
       ]
     },
     {
       "id": "n13",
       "no": "13",
-      "actZh": "第三幕 · 工厂奇遇",
-      "actEn": "Act III · Inside the Factory",
-      "titleZh": "坚果房 · 薇露卡坠落",
-      "titleEn": "Veruca and the Squirrels",
-      "textZh": "坚果房里，松鼠们正在分拣坚果。薇露卡看中了一只会表演的松鼠，不顾旺卡警告冲进分拣线想抓它，被松鼠们合力推下垃圾滑道，成了被当作「坏坚果」扔掉的第三个出局者。",
-      "textEn": "In the Nut Room squirrels sort nuts by instinct. Veruca spots a performing squirrel, ignores Wonka's warning and lunges for it — the squirrels shove her down the garbage chute like a bad nut. Third out.",
-      "sceneZh": "成百上千只松鼠坐在小凳上，飞快地把好坚果与坏坚果分开。薇露卡冲进队列的瞬间，工人们集体停手、转头看她；还没等父亲伸手拉住，松鼠们就一拥而上，把这个「坏坚果」推了下去。",
-      "sceneEn": "Hundreds of squirrels sit on little stools, sorting good nuts from bad at speed. The moment Veruca charges in, the whole line stops and turns. Before her father can grab her, the squirrels swarm and tumble this bad nut down the chute.",
+      "actZh": "第四部分 · 工厂之旅",
+      "actEn": "Part Four · The Factory Tour",
+      "titleZh": "巧克力室",
+      "titleEn": "The Chocolate Room",
+      "textZh": "巧克力室：糖果花、糖果树、巧克力河，一切都能吃。旺卡只交代一件事——别靠近那条河。",
+      "textEn": "The chocolate room: candy flowers, candy trees, a chocolate river, all of it edible. Wonka has exactly one instruction — stay away from the river.",
+      "sceneZh": "奥古斯都俯身去喝，整个人跌进河里不见了；旺卡只是平静地说「管道通向软糖室」，并让人带格鲁普太太去找儿子。九个欧帕伦帕人随即上台，用一首歌唱完「贪吃的下场」。",
+      "sceneEn": "Augustus leans in to drink and goes over the edge; Wonka merely remarks that the pipe leads to the fudge room and sends a worker to take Mrs. Gloop to her son. Nine Oompa-Loompas take the stage to sing what becomes of a greedy child.",
       "imgs": [
         {
-          "src": "assets/img/scenes/n13_a.jpg",
-          "capZh": "薇露卡·索尔特（朱莉亚·温特 饰）",
-          "capEn": "Veruca Salt (Julia Winter)"
+          "src": "assets/img/scenes/s13_a.jpg",
+          "capZh": "巧克力室布景与全阵容",
+          "capEn": "The chocolate room set and the company"
         },
         {
-          "src": "assets/img/scenes/n13_b.jpg",
-          "capZh": "《查理和巧克力工厂》剧照",
-          "capEn": "Still from Charlie and the Chocolate Factory"
+          "src": "assets/img/scenes/s13_b.jpg",
+          "capZh": "格鲁普一家在巧克力室里",
+          "capEn": "The Gloop family in the chocolate room"
         },
         {
-          "src": "assets/img/scenes/n13_c.jpg",
-          "capZh": "《查理和巧克力工厂》剧照",
-          "capEn": "Still from Charlie and the Chocolate Factory"
+          "src": "assets/img/scenes/s13_c.jpg",
+          "capZh": "奥古斯都扑向河边",
+          "capEn": "Augustus lunges for the chocolate"
+        },
+        {
+          "src": "assets/img/scenes/s13_d.jpg",
+          "capZh": "他消失在河沿，用的是排练好的隐藏走位",
+          "capEn": "He disappears over the edge using the rehearsed concealed move"
+        },
+        {
+          "src": "assets/img/scenes/s13_e.jpg",
+          "capZh": "欧帕伦帕人的第一支歌",
+          "capEn": "The Oompa-Loompas' first number"
         }
       ]
     },
     {
       "id": "n14",
       "no": "14",
-      "actZh": "第三幕 · 工厂奇遇",
-      "actEn": "Act III · Inside the Factory",
-      "titleZh": "电视房 · 迈克变小",
-      "titleEn": "Mike Shrinks in the TV Room",
-      "textZh": "旺卡用电视传送巧克力，迈克偏要自己钻进传送装置，把自己变成了电视信号里的微粒。虽然最终被「拉」了出来，但身体只剩一点点大，还得靠拉太妃糖机拉回正常尺寸。第四个出局。",
-      "textEn": "Wonka uses the TV room to beam chocolate around the world. Mike insists on climbing into the teleporter himself and becomes a spray of TV signal. He is pulled back out — tiny — and must be stretched back to size by the taffy puller. Fourth out.",
-      "sceneZh": "传送室里，一颗巧克力被扫描、拆解、再在屏幕里重组。迈克看得兴起，趁众人不备跳上平台按钮一按——屏幕闪过一团光影，他的父亲回头时，儿子已经只剩一个巴掌大。奥帕·伦帕人唱着歌进来，把他送去了拉糖机。",
-      "sceneEn": "In the television room a chocolate bar is scanned, disassembled, reassembled on screen. Mike, thrilled, hops onto the platform and hits the button — the screen flashes and his father turns to find his son palm-sized. The Oompa-Loompas march in singing and carry him off to the taffy puller.",
+      "actZh": "第四部分 · 工厂之旅",
+      "actEn": "Part Four · The Factory Tour",
+      "titleZh": "传送室",
+      "titleEn": "The Teleportation Room",
+      "textZh": "传送室：旺卡演示把巧克力拆成信号、送进屏幕、再原样还原。他反复强调——不要站到发射器前面。",
+      "textEn": "The teleportation room, where Wonka beams a chocolate bar into a screen and rebuilds it. Do not stand in front of the transmitter.",
+      "sceneZh": "迈克明知不能站到发射器前面，还是凑过去看了一眼；灯一闪、全场黑了一下，他人就没了。再出现时只在接收屏里——父亲捧起一个跟他穿着一模一样的小人偶，欧帕伦帕人唱着歌把他送去拉糖机。",
+      "sceneEn": "Mike is told not to get in front of the transmitter and steps up for a look anyway; the lights flicker, the stage blacks out, and he is gone. He reappears only inside the receiving screen — his father lifts out a tiny doll dressed exactly like him, and the Oompa-Loompas sing him off to the taffy puller.",
       "imgs": [
         {
-          "src": "assets/img/scenes/n14_a.jpg",
-          "capZh": "迈克·蒂维（乔丹·弗雷 饰）",
-          "capEn": "Mike Teavee (Jordan Fry)"
+          "src": "assets/img/scenes/s14_a.jpg",
+          "capZh": "传送室布景与黄黑警示地贴",
+          "capEn": "The teleportation room set with its hazard-striped floor"
         },
         {
-          "src": "assets/img/scenes/n14_b.jpg",
-          "capZh": "《查理和巧克力工厂》剧照",
-          "capEn": "Still from Charlie and the Chocolate Factory"
+          "src": "assets/img/scenes/s14_b.jpg",
+          "capZh": "父亲把掌心的迈克举起来",
+          "capEn": "His father holds the palm-sized Mike up"
         },
         {
-          "src": "assets/img/scenes/n14_c.jpg",
-          "capZh": "《查理和巧克力工厂》剧照",
-          "capEn": "Still from Charlie and the Chocolate Factory"
+          "src": "assets/img/scenes/s14_c.jpg",
+          "capZh": "牛仔电视的老板彻底崩了",
+          "capEn": "The Cowboy TV boss falls apart"
+        },
+        {
+          "src": "assets/img/scenes/s14_d.jpg",
+          "capZh": "欧帕伦帕人唱「别整天看电视」",
+          "capEn": "The Oompa-Loompas' television song"
         }
       ]
     },
     {
       "id": "n15",
       "no": "15",
-      "actZh": "第四幕 · 终局",
-      "actEn": "Act IV · The Last Act",
-      "titleZh": "旺卡揭晓的答案",
-      "titleEn": "Wonka's Real Prize",
-      "textZh": "参观结束，只剩查理和约瑟夫爷爷。旺卡这才说出真相：这场参观是一场「选继承人」的考验，他要找一个不贪婪、愿意听懂他话的孩子——而这个人就是查理。",
-      "textEn": "The tour over, only Charlie and Grandpa Joe remain. Wonka finally reveals the truth: the tour was a test to find an heir — a child who isn't greedy and who listens. That child is Charlie.",
-      "sceneZh": "空荡荡的厂房里，旺卡把两人领到办公室，平静地宣布：工厂、以及那张终身糖果金券，都属于查理。约瑟夫爷爷又惊又喜，查理却一时说不出话——这份礼物太大，大得让人不安。",
-      "sceneEn": "In the empty factory Wonka leads them to his office and calmly announces that the factory — and the lifetime supply of chocolate — belong to Charlie. Grandpa Joe is overjoyed; Charlie cannot speak. The gift is enormous, and somehow unsettling.",
+      "actZh": "第四部分 · 工厂之旅",
+      "actEn": "Part Four · The Factory Tour",
+      "titleZh": "发明室",
+      "titleEn": "The Invention Room",
+      "textZh": "发明室：还没测试完的三餐口香糖，和一瓶笑声汽水。旺卡话没说完，维奥莱特已经把口香糖抢过去嚼了。",
+      "textEn": "The invention room, with an untested three-course gum and a bottle of laughing soda pop. Wonka has not finished explaining before Violet has the gum in her mouth.",
+      "sceneZh": "她一道道报菜名——番茄汤、烤鸡配蒜香土豆，接着等甜点；甜点还没到，脸就开始发蓝，身体鼓成一颗巨大的蓝莓。旺卡喊出「蓝色警报」、让人把她送去榨汁室，欧帕伦帕人又唱起来。",
+      "sceneEn": "She announces each course — tomato soup, roast chicken with garlic potatoes, then dessert — and before dessert arrives her face turns blue and she swells into a giant blueberry. Wonka calls a code blue and sends her to the juicing room, and the Oompa-Loompas sing again.",
       "imgs": [
         {
-          "src": "assets/img/scenes/n15_a.jpg",
-          "capZh": "威利·旺卡（约翰尼·德普 饰）",
-          "capEn": "Willy Wonka (Johnny Depp)"
+          "src": "assets/img/scenes/s15_a.jpg",
+          "capZh": "发明室的玻璃器皿布景",
+          "capEn": "The invention room, all glassware and tubing"
         },
         {
-          "src": "assets/img/scenes/n15_b.jpg",
-          "capZh": "威利·旺卡（约翰尼·德普 饰）",
-          "capEn": "Willy Wonka (Johnny Depp)"
+          "src": "assets/img/scenes/s15_b.jpg",
+          "capZh": "维奥莱特在蓝光里嚼那块口香糖",
+          "capEn": "Violet chewing the gum in blue light"
         },
         {
-          "src": "assets/img/scenes/n15_c.jpg",
-          "capZh": "威利·旺卡（约翰尼·德普 饰）",
-          "capEn": "Willy Wonka (Johnny Depp)"
+          "src": "assets/img/scenes/s15_c.jpg",
+          "capZh": "她整个人鼓成一颗蓝莓",
+          "capEn": "She swells into a blueberry"
+        },
+        {
+          "src": "assets/img/scenes/s15_d.jpg",
+          "capZh": "三道菜口香糖：旺卡与维奥莱特一家",
+          "capEn": "The three-course gum: Wonka and Violet's family"
+        },
+        {
+          "src": "assets/img/scenes/s15_e.jpg",
+          "capZh": "变成蓝莓的维奥莱特被送去榨汁室",
+          "capEn": "Violet, now a blueberry, is taken off to the juicing room"
         }
       ]
     },
     {
       "id": "n16",
       "no": "16",
-      "actZh": "第四幕 · 终局",
-      "actEn": "Act IV · The Last Act",
-      "titleZh": "查理的拒绝",
-      "titleEn": "Charlie Says No",
-      "textZh": "继承工厂有个条件：查理必须永远离开家人。查理毫不犹豫地拒绝了——对他来说，家人比全世界最大的工厂更重要。这一幕，让旺卡第一次认真重新审视「家庭」这两个字。",
-      "textEn": "The inheritance has a condition: Charlie must leave his family behind, forever. Charlie refuses without hesitation — his family matters more than the world's greatest factory. It is the first time Wonka has to really think about what a family is.",
-      "sceneZh": "旺卡把话说完，等着查理点头；查理却只是摇摇头，把金券推了回去，说没有家人，工厂再大也没有意义。旺卡愣在原地，喃喃自语，第一次带着困惑离开了自己的工厂——身后是查理和爷爷相视而笑。",
-      "sceneEn": "Wonka finishes and waits for Charlie to nod; instead Charlie shakes his head and pushes the ticket back, saying a factory means nothing without family. Wonka freezes, mutters to himself, and leaves his factory bewildered — while Charlie and Grandpa Joe exchange a smile behind him.",
+      "actZh": "第四部分 · 工厂之旅",
+      "actEn": "Part Four · The Factory Tour",
+      "titleZh": "一点笑声汽水",
+      "titleEn": "A Little Laughing Pop",
+      "textZh": "队伍走远后，查理和乔爷爷没忍住，偷喝了笑声汽水——两个人趴在地上笑得停不下来，被两个工人当场撞见。",
+      "textEn": "Left behind, Charlie and Grandpa Joe cannot resist the laughing soda pop — and end up on the floor, unable to stop laughing, caught by two workers.",
+      "sceneZh": "两人慌忙道歉，追着队伍跑掉。工人看着那瓶汽水，也尝了一口，然后一起笑成一团。",
+      "sceneEn": "They apologise and scramble after the group. The workers look at the bottle, try a sip themselves — and dissolve into laughter too.",
       "imgs": [
         {
-          "src": "assets/img/scenes/n16_a.jpg",
-          "capZh": "查理·巴克特（弗莱迪·海默 饰）",
-          "capEn": "Charlie Bucket (Freddie Highmore)"
+          "src": "assets/img/scenes/s16_a.jpg",
+          "capZh": "查理与爷爷站在汽水前",
+          "capEn": "Charlie and Grandpa Joe at the bottle"
         },
         {
-          "src": "assets/img/scenes/n16_b.jpg",
-          "capZh": "查理·巴克特（弗莱迪·海默 饰）",
-          "capEn": "Charlie Bucket (Freddie Highmore)"
+          "src": "assets/img/scenes/s16_b.jpg",
+          "capZh": "爷爷先喝了一口",
+          "capEn": "Grandpa takes the first sip"
         },
         {
-          "src": "assets/img/scenes/n16_c.jpg",
-          "capZh": "《查理和巧克力工厂》剧照",
-          "capEn": "Still from Charlie and the Chocolate Factory"
+          "src": "assets/img/scenes/s16_c.jpg",
+          "capZh": "两个人趴在地上笑到站不起来",
+          "capEn": "Both of them on the floor, laughing too hard to stand"
+        },
+        {
+          "src": "assets/img/scenes/s16_d.jpg",
+          "capZh": "工人尝完，互相指着对方大笑",
+          "capEn": "The workers try it and point at each other, laughing"
         }
       ]
     },
     {
       "id": "n17",
       "no": "17",
-      "actZh": "第四幕 · 终局",
-      "actEn": "Act IV · The Last Act",
-      "titleZh": "父子和解，一家人住进工厂",
-      "titleEn": "Reunion — and a New Home",
-      "textZh": "在查理的影响下，旺卡回到童年住过的房子，与多年失和、一直默默收集他剪报的牙医父亲威尔伯重逢和解。随后，巴克特一家七口搬进工厂，旺卡也成了这个家的一员。",
-      "textEn": "Moved by Charlie, Wonka returns to his childhood home and reconciles with Wilbur, the dentist father who kept a wall of clippings about him all these years. Then the seven Buckets move into the factory — and Wonka becomes part of the family.",
-      "sceneZh": "旺卡在查理家喝了一碗卷心菜汤，被这一家人的笑闹弄得手足无措。隔天他回到旧宅，在父亲的诊室里看见满墙关于自己的剪报；父子没说几句话，却都红了眼眶。不久后，巴克特一家在工厂里安了家，旺卡也留了下来。",
-      "sceneEn": "Wonka drinks cabbage soup at the Bucket house and is quietly overwhelmed by their noise and laughter. The next day he returns to the old family home and finds a wall of clippings about himself in his father's surgery; father and son barely speak, yet both are close to tears. Soon the Buckets settle into the factory — and Wonka stays with them.",
+      "actZh": "第四部分 · 工厂之旅",
+      "actEn": "Part Four · The Factory Tour",
+      "titleZh": "金蛋室",
+      "titleEn": "The Golden Egg Room",
+      "textZh": "金蛋室：金鹅下蛋，机器分拣好蛋与坏蛋，坏的滑进次品槽。双胞胎一开口就要最大的那一颗。",
+      "textEn": "The golden egg room: golden geese lay, a machine sorts good eggs from bad, and the bad ones go down the reject chute. The twins want the biggest egg.",
+      "sceneZh": "旺卡说这些鹅和蛋都不卖，索尔特太太回「什么都有价钱」，他答「不是什么都有人买」。《我现在就要》唱到最后，姐妹俩带着金蛋站上传送台、一起消失——旺卡只说了一句「她们是坏蛋」，索尔特太太也被带走。",
+      "sceneEn": "Wonka says neither the geese nor the eggs are for sale; Mrs. Salt says everything has a price, and he answers that not everything has a customer. Halfway through I Want It Now the sisters climb onto the platform and go down the reject chute together — and Mrs. Salt is led away too.",
       "imgs": [
         {
-          "src": "assets/img/scenes/n17_a.jpg",
-          "capZh": "威尔伯·旺卡（克里斯托弗·李 饰）",
-          "capEn": "Wilbur Wonka (Christopher Lee)"
+          "src": "assets/img/scenes/s17_a.jpg",
+          "capZh": "好蛋与坏蛋的分拣传送带，以及巨型金蛋道具",
+          "capEn": "The GOOD / BAD conveyor and the giant golden egg prop"
         },
         {
-          "src": "assets/img/scenes/n17_b.jpg",
-          "capZh": "威利·旺卡（约翰尼·德普 饰）",
-          "capEn": "Willy Wonka (Johnny Depp)"
+          "src": "assets/img/scenes/s17_b.jpg",
+          "capZh": "索尔特太太与两个女儿",
+          "capEn": "Mrs. Salt and the two sisters"
         },
         {
-          "src": "assets/img/scenes/n17_c.jpg",
-          "capZh": "《查理和巧克力工厂》剧照",
-          "capEn": "Still from Charlie and the Chocolate Factory"
+          "src": "assets/img/scenes/s17_c.jpg",
+          "capZh": "姐妹俩抢那颗最大的金蛋",
+          "capEn": "The sisters fight over the biggest egg"
+        },
+        {
+          "src": "assets/img/scenes/s17_d.jpg",
+          "capZh": "两个人一起站上传送台",
+          "capEn": "The two of them on the platform together"
+        },
+        {
+          "src": "assets/img/scenes/s17_e.jpg",
+          "capZh": "欧帕伦帕人唱「这该怪谁」",
+          "capEn": "The Oompa-Loompas ask who is really to blame"
         }
       ]
+    },
+    {
+      "id": "n18",
+      "no": "18",
+      "actZh": "第五部分 · 旺卡的密码与终场",
+      "actEn": "Part Five · Wonka's Secret & Finale",
+      "titleZh": "旺卡的办公室",
+      "titleEn": "Wonka's Office",
+      "textZh": "参观结束，只剩查理和乔爷爷。旺卡宣布终身巧克力供应，随后查理主动开口：那瓶汽水是他和爷爷偷喝的。",
+      "textEn": "The tour is over and only Charlie and Grandpa Joe are left. Wonka offers a lifetime supply of chocolate — and Charlie volunteers the truth about the soda pop.",
+      "sceneZh": "旺卡说团队早就汇报过了，那瓶东西根本没做完，规矩才重要；末了只给一句「判断得不错」。接着萨默女士出现——她和旺卡自小在孤儿院相识，那块「漏网」的巧克力是她故意留给查理的。旺卡要找的不是参观者，是一个会照顾厂里人、而不只是门口那块招牌的人。",
+      "sceneEn": "Wonka says his team reported it long before, that the pop was unfinished and that this is precisely why instructions matter, and allows only: good judgement. Then Ms. Summer arrives — she and Wonka have known each other since they were orphans, and the bar that had been missed was left for Charlie on purpose. Wonka was not looking for a visitor. He was looking for someone who would care about the people working here, not just the name above the gates.",
+      "imgs": [
+        {
+          "src": "assets/img/scenes/s18_a.jpg",
+          "capZh": "旺卡在办公桌前，桌上摆着留声机和玻璃罩里的金钥匙；查理与乔爷爷走进来",
+          "capEn": "Wonka at his desk, a gramophone and the golden key under glass beside him, as Charlie and Grandpa Joe come in"
+        },
+        {
+          "src": "assets/img/scenes/s18_b.jpg",
+          "capZh": "萨默女士来到办公室，旺卡迎上去——正是他把这位糖果店老板娘请来的",
+          "capEn": "Ms. Summer arrives and Wonka steps forward to greet her — he invited her himself"
+        },
+        {
+          "src": "assets/img/scenes/s18_c.jpg",
+          "capZh": "查理抱住旺卡，乔爷爷在一旁看着",
+          "capEn": "Charlie hugs Wonka while Grandpa Joe watches"
+        }
+      ]
+    },
+    {
+      "id": "n19",
+      "no": "19",
+      "actZh": "第五部分 · 旺卡的密码与终场",
+      "actEn": "Part Five · Wonka's Secret & Finale",
+      "titleZh": "终曲《纯粹的想象》",
+      "titleEn": "Finale: “Pure Imagination”",
+      "textZh": "全体演员在《纯粹的想象》里定格谢幕：查理与家人居中，旺卡和萨默女士站在两侧。",
+      "textEn": "The whole company freezes into the curtain call under Pure Imagination: Charlie and his family at the centre, Wonka and Ms. Summer on either side.",
+      "sceneZh": "从两个抢着上台的欧帕伦帕人，到最后一张金奖券落到一个愿意分巧克力的人手里——这出戏在歌声里收住。",
+      "sceneEn": "It began with two Oompa-Loompas arguing about who was late, and it ends with the last Golden Ticket going to the child who shared his chocolate. The show closes on the song.",
+      "imgs": [
+        {
+          "src": "assets/img/scenes/s19_a.jpg",
+          "capZh": "全体演员在《查理和巧克力工厂》标题画面前列队谢幕",
+          "capEn": "The whole company lines up to bow beneath the show's title artwork"
+        },
+        {
+          "src": "assets/img/scenes/s19_b.jpg",
+          "capZh": "从观众席看过去：一整排演员与右侧的乐团",
+          "capEn": "Seen from the hall: the full line of performers, with the orchestra at the right"
+        }
+      ]
+    }
+  ],
+  "PARTS": [
+    {
+      "actZh": "第一部分 · 旺卡的公告与金奖券热潮",
+      "actEn": "Part One · The Announcement & Golden Ticket Fever",
+      "descZh": "威利·旺卡向全世界宣布：六张金奖券藏在六块普通旺卡巧克力的包装纸下，找到的人可以带一位大人，走进他那座关了很多年的工厂。消息一出，全世界的电视同时中断，人人都去抢着拆巧克力，演员们随即献上「金奖券热潮」的歌舞。",
+      "descEn": "Willy Wonka announces to the world: six Golden Tickets are hidden under the wrappers of six ordinary Wonka Bars, and whoever finds one may bring an adult through the gates of a factory that has stood shut for years. Television stops everywhere, the world starts tearing open chocolate, and the company breaks into the Golden Ticket Fever number."
+    },
+    {
+      "actZh": "第二部分 · 认识金奖券得主",
+      "actEn": "Part Two · Meet the Winners",
+      "descZh": "五位获奖者陆续登场：贪吃的奥古斯都·格鲁普、被宠坏的双胞胎薇露卡与薇薇安、好胜的维奥莱特·博雷加德，以及沉迷屏幕的迈克·蒂维。他们个性鲜明，缺点也一目了然——而这些缺点马上就要让他们自食其果。",
+      "descEn": "Five winners take their turn in front of the cameras: greedy Augustus Gloop, the spoiled twins Veruca and Vivienne, competitive Violet Beauregarde and screen-addicted Mike Teavee. Each of them is vivid, each flaw is plainly on show — and every flaw is about to be paid for."
+    },
+    {
+      "actZh": "第三部分 · 查理的金奖券",
+      "actEn": "Part Three · Meet Charlie",
+      "descZh": "这里我们认识查理·巴克特，一个心地善良的男孩。他和父母、四位祖父母挤在一间歪斜的小屋里，穷得一年只买得起一块巧克力，却从不缺爱。出乎所有人的意料，他拿到了最后那张金奖券。",
+      "descEn": "Now we meet Charlie Bucket, a kind boy in a family that has love but no money: parents and four grandparents in one crooked room, one chocolate bar a year. Then, to everyone's astonishment, he finds the last Golden Ticket."
+    },
+    {
+      "actZh": "第四部分 · 工厂之旅",
+      "actEn": "Part Four · The Factory Tour",
+      "descZh": "工厂大门打开，获奖者们走进一个奇妙的世界：巧克力河、糖果花园，还有载歌载舞的欧帕伦帕人。然而孩子们一个接一个败给了自己的坏习惯，并为此付出代价——走到最后的只剩查理。",
+      "descEn": "The gates open and the winners step into a world of chocolate rivers, candy gardens and dancing Oompa-Loompas. One by one the children lose to their own bad habits and pay for it — until only Charlie is left."
+    },
+    {
+      "actZh": "第五部分 · 旺卡的密码与终场",
+      "actEn": "Part Five · Wonka's Secret & Finale",
+      "descZh": "最后只剩下查理。旺卡揭开了真相：这次参观其实是一场考验，为的是找一个诚实、愿意分享、会把工厂里的人放在心上的继承人。查理得到了最珍贵的奖品——整座工厂。全体演员齐聚舞台，以一首《纯粹的想象》结束全剧。",
+      "descEn": "Only Charlie remains. Wonka reveals the truth: the tour was a test, looking for an honest heir who would share what he had and care about the people inside the factory rather than the name above the gates. Charlie wins the greatest prize of all — the factory itself. The whole company returns to the stage to close the show with Pure Imagination."
     }
   ]
 };

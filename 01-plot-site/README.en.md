@@ -1,145 +1,91 @@
-# Charlie and the Chocolate Factory — 2005 Plot Timeline
+# Charlie and the Chocolate Factory — Scene Guide
 
-An English edition of `README.md`. The Chinese original remains the primary document; this file
-describes the same project, the same files and the same limitations.
+A **scene-by-scene companion** to the HC Winter Concert stage production:
+19 scenes on one horizontal timeline, each with rehearsal stills and a bilingual note.
 
-A fan-made timeline page built around the 2005 Tim Burton film *Charlie and the Chocolate Factory*.
+> 中文版：[README.md](README.md)
 
-- Horizontally scrolling timeline covering **17 plot beats** (still grouped into four acts in the
-  data, but **act names are not shown on the page** — cards carry only their number, 01–17)
-- Each beat carries film stills. Clicking a still opens a **scene view**: stills on the left
-  (switchable thumbnails), a written description of that beat on the right
-- **English by default**: the first screen every visitor sees is the English edition; the header button
-  switches to Chinese for the current page only (a reload returns to English)
-- **Self-running demo**: after 5 seconds without mouse, wheel or keyboard input the timeline starts
-  playing on its own — each beat holds for **30 seconds** (its card scrolls to the centre and its still
-  dialog opens, cycling through that beat's three stills every 10 seconds). After all 17 beats it
-  returns to the first and loops. Any input stops the demo immediately and hands control back; another
-  5 idle seconds start it again
+## What the site is
+
+- **Five part cards + 19 scene cards**: each part opens with a purple card carrying the programme's
+  part title, a short description of that part and its scene count; the scenes follow, numbered 01–19,
+  each with a small part label in its top-right corner
+  (Part One The Announcement & Golden Ticket Fever / Part Two Meet the Winners / Part Three Meet Charlie /
+  Part Four The Factory Tour / Part Five Wonka's Secret & Finale)
+- 2–5 stills per scene (51 in total). Clicking a still opens the **scene view**: stills on the left (switchable
+  thumbnails), the written note for that scene on the right
+- **English by default**: the first screen every visitor sees is English; the header button switches to
+  Chinese for the current page only (a reload returns to English)
+- **Self-running demo**: after **25 seconds** without mouse, wheel or keyboard input the timeline
+  starts on its own. How long each card holds depends on its still count — **26 seconds minimum, plus
+  6 seconds per photo** (32 s for one still, 56 s for five) — enough to read the note and look at the
+  pictures (the card scrolls to the centre and its still dialog opens).
+  After all 19 it returns to the first and loops. Any input stops the demo and hands control back
 
 ## Running it
 
-A static page: no build step, no dependencies. Either way works:
+A static page: no build step, no dependencies.
 
 ```sh
-# Option 1 — open the file directly
-open index.html          # double-clicking index.html also works
-
-# Option 2 — a local server (recommended; any static server will do)
-python3 -m http.server 8765
-# then visit http://127.0.0.1:8765/
+open index.html                       # just open the file
+python3 -m http.server 8765           # or serve it, then visit http://127.0.0.1:8765/
 ```
 
 ## Project layout
 
 ```
-charlie-chocolate-factory/
+01-plot-site/
 ├── index.html          # page skeleton
 ├── css/style.css       # styling (golden-ticket cards, horizontal timeline, two-column scene dialog)
-├── js/data.js          # data: UI strings / film facts / plot beats (bilingual)
+├── js/data.js          # data: UI strings / the 19 scenes (bilingual)
 ├── js/app.js           # interaction: rendering, language switch, dialogs, horizontal scroll, auto-play
 ├── assets/img/
-│   ├── scenes/         # 51 stills (three per beat)
-│   └── poster.jpg      # film poster
-├── scripts/
-│   ├── assets-manifest.json  # image download manifest (source and destination)
-│   └── fetch_assets.sh       # re-download and re-compress every image
+│   ├── scenes/         # 51 rehearsal stills
+│   └── poster.jpg      # hero image (the factory gates)
+├── PHOTO-MAP.md        # still ↔ scene map, traceable back to the original filenames
+├── scene3d.html        # 3D scene page (unlinked since 19 Oct 2026; the URL still opens it)
+├── js/scene3d.js
 └── README.md
 ```
 
 ## Sources
 
-Plot and character material is drawn from Baidu Baike entries and cross-checked against Wikipedia:
+- **Script**: `CCF Official Script V2`, the Mr. Matt production draft; scene content follows the script.
+- **Part titles**: taken verbatim from the printed programme.
+- **Stills**: the rehearsal of 9 December 2026 — 60 original photographs in two batches, 51 of them used here, resized
+  to 1280 px wide (`sips -Z 1280 -s format jpeg -s formatOptions 70`).
+- **Running time**: the script's own estimates add up to about 67 minutes.
 
-| Material | Link |
-|---|---|
-| Film entry (plot summary and so on) | https://baike.baidu.com/item/查理和巧克力工厂/85490 |
-| Willy Wonka | https://baike.baidu.com/item/威利·旺卡/61185718 |
-| Charlie Bucket | https://baike.baidu.com/item/查理·巴克特/61185428 |
-| Grandpa Joe (Joseph) | https://baike.baidu.com/item/约瑟夫/61185427 |
-| Augustus Gloop | https://baike.baidu.com/item/奥古斯特斯·格卢普/61185722 |
-| Veruca Salt | https://baike.baidu.com/item/薇露卡·索尔特/61185725 |
-| Violet Beauregarde | https://baike.baidu.com/item/紫罗兰·博雷加德/67723901 |
-| Mike Teavee | https://baike.baidu.com/item/迈克·蒂维/61185724 |
-| The Oompa-Loompas | https://baike.baidu.com/item/奥帕·伦帕人/67845827 |
-| Wilbur Wonka (a 2005-film-original character) | https://baike.baidu.com/item/威尔伯·旺卡/61185803 |
-| Wikipedia (cross-reference) | https://zh.wikipedia.org/wiki/查理和巧克力工厂 |
+## Images and rights
 
-Note: Wikipedia article bodies could not be reached from the scraping environment, so the page keeps
-those links as cross-references only. No Wikipedia prose is quoted.
+- The stills are photographs of our own rehearsals; use of performers' likenesses follows the school's
+  and parents' arrangements.
+- The characters and story come from Roald Dahl's *Charlie and the Chocolate Factory*; rights remain
+  with the rights holders. This site is a non-commercial companion to a school production.
 
-## Image sources and copyright
+## Editing content
 
-- All photographs come from Baidu Baike galleries: character portraits, film stills and the poster
-  (2005 film).
-- Copyright in the film, the character designs and the stills belongs to **Warner Bros. Pictures**
-  and the relevant rights holders.
-- This page is a **non-commercial** fan project. Commercial use requires a licence from the rights
-  holders.
-- To change an image: edit `scripts/assets-manifest.json` and re-run `bash scripts/fetch_assets.sh`.
+Either:
 
-## Known limitations
+1. Double-click `04-editor/start-editor.command` in the project root and edit in the browser (it
+   validates and backs up before saving).
+2. Edit `js/data.js` directly — the whole file is JSON — and reload.
 
-- Images are mapped to beats automatically, favouring each character's own gallery (still from the
-  matching character entry, topped up with film stills). Some pairings are therefore approximate;
-  they can be replaced after a manual check.
-- The Oompa-Loompa entry also covers the 2023 film *Wonka*; if its portrait shows the *Wonka* design,
-  swap it for a film still in `scripts/assets-manifest.json`.
-- The English text is a full parallel rewrite of the Chinese material (same facts, rewritten — not
-  machine translated).
-- Only the 2005 film is covered; neither the 1971 *Willy Wonka & the Chocolate Factory* nor the 2023
-  *Wonka* is included.
+> In the editor, do **not** press “按顺序重排编号” (renumber in order): it rewrites the card numbers.
 
 ## Public access
 
-The site is fully static and served by GitHub Pages; no server is required.
+Fully static, served by GitHub Pages:
 
-- Plot site: `https://ree-29lab.github.io/winter-concert/01-plot-site/`
+- Scene guide: `https://ree-29lab.github.io/winter-concert/01-plot-site/`
 - Hub page: `https://ree-29lab.github.io/winter-concert/`
 
-Local preview is unaffected: double-click `启动/启动剧情站.command` in the project root, or run `python3 -m http.server` here.
+Local preview: double-click `lan/start-plot-site.command` in the project root.
 
+## History
 
-## 3D scene (offline since 19 October 2026)
-
-- **No longer served**: the “◈ 3D scene” button in the site header and the 3D entry in the admin
-  toolbar have both been removed. `scene3d.html` and `js/scene3d.js` are still in the folder — nothing
-  links to them, but typing the URL directly still opens the page.
-- To bring it back: copy `index.html`, `js/app.js` and `admin/index.html` from
-  `.backup/3doff-2026-10-19/` back into place.
-- The notes below describe that page as it was when it was online:
-
-- Page: `scene3d.html`
-- State at the time: **stage 3 — the Bucket house (exterior, ground-floor living room, attic, seven
-  people)**. Exterior: timber walls, sagging roof, crooked chimney, snow at the base of the walls, a
-  doorway. Ground floor: the big bed, table, two chairs, cupboard, stove, firewood, coat rail, oil
-  lamp, the standing parents, and the four grandparents lying in bed with only heads and shoulders
-  showing. Attic: thin mattress, toothpaste-cap furniture, a miniature factory built from toothpaste
-  caps, roof trusses, the gable, and Charlie standing. Interior light spills outside through the
-  doorway and a gap in the east wall. **The factory, its interior and the town in front of it were
-  never modelled.** All materials were flat colours, no textures.
-- How to extend it: see the comment block at the top of `js/scene3d.js`. The mountable empty groups
-  are `house` (with `frontGroup` / `roofGroup` / `interiorGroup` / `atticGroup`, the last three hidden
-  per mode), `factory` (with `factoryExt` / `factoryInt`, world origin (18, 0, -2)) and `townGroup`.
-- Three tables drive the behaviour: `MOVE_BOUNDS` / `MOVE_SPEED` (movement box and speed per mode),
-  `STATIONS` (camera positions inside the factory, matched by `#stations` buttons) and `TOUR` (the
-  order of the tour stops, matched by the bottom buttons and “▶ 自动巡览”).
-- Camera: the bottom tour buttons step through `TOUR` (four stops: exterior / indoor / attic /
-  workshop); “▶ 自动巡览” advances automatically; adding `?view=<stop key>` to the URL jumps straight
-  to a stop; `window.__CCTF3D` is available in the console for debugging.
-- Implementation: three.js r128, vendored in `js/lib/` so it works offline. No build step, no external
-  dependencies.
-
-## Image replacement backend (local only)
-
-- Start: `bash bin/admin.sh start` (or “网站-换图后台” in the 🍫巧克力工厂 Desktop folder), then open
-  `http://127.0.0.1:8770/`
-- Stop: `bash bin/admin.sh stop`. Status: `bash bin/admin.sh status`
-- What it does: lists all 52 replaceable slots (poster and 51 stills). The interface and
-  every slot name and note are **bilingual on one screen**. An uploaded image is converted to JPEG
-  (longest edge 1200 px) and written over the site file; the first replacement backs up the original,
-  and every slot can be restored in one click. Refresh the site to see the change.
-- Security: the backend binds to `127.0.0.1` only, so public visitors cannot reach it. Write endpoints
-  require an `x-cctf-admin` header, which blocks cross-site submissions from other pages.
-- After changing image paths in `js/data.js`, re-run `node scripts/gen-slots.cjs` to refresh the slot
-  list.
+- The site began as a 17-beat timeline of the 2005 Tim Burton film, built as an EAP AI Foundations
+  project; since 10 December 2026 it is the 19-scene guide to this production. The old version can be
+  recovered from the git tag `pre-production-rework`.
+- `scene3d.html` and `js/scene3d.js` are the 3D scene page left over from that project. Nothing links
+  to it now, but it is kept in the folder.
