@@ -50,7 +50,7 @@ python3 -m http.server 8765           # or serve it, then visit http://127.0.0.1
 
 ## Sources
 
-- **Script**: `CCF Official Script V2`, the Mr. Matt production draft; scene content follows the script.
+- **Script**: `CCF Official Script V2`; scene content follows the script.
 - **Part titles**: taken verbatim from the printed programme.
 - **Stills**: the rehearsal of 9 December 2026 — 60 original photographs in two batches, 51 of them used here, resized
   to 1280 px wide (`sips -Z 1280 -s format jpeg -s formatOptions 70`).

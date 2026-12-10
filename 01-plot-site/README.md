@@ -43,7 +43,7 @@ python3 -m http.server 8765           # 或起个本地服务器，访问 http:/
 
 ## 内容来源
 
-- **脚本**：`CCF Official Script V2`（Mr. Matt 导演版演出本），场次内容按脚本正文整理。
+- **脚本**：`CCF Official Script V2`，场次内容按脚本正文整理。
 - **段名**：照节目单原文（五个 Part 的英文与中文标题）。
 - **剧照**：2026-12-09 连排现场，两批共 60 张原始照片，站内选入 51 张；
   原图压到 1280px 宽（`sips -Z 1280 -s format jpeg -s formatOptions 70`）后入库。

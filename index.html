@@ -76,26 +76,87 @@
     color: #7e6f8f;
     text-align: center;
   }
+  .langbar { display: flex; justify-content: flex-end; gap: 6px; margin-bottom: clamp(10px, 2.5vw, 18px); }
+  .langbar button {
+    appearance: none;
+    font: inherit;
+    font-size: 11.5px;
+    letter-spacing: .16em;
+    text-transform: uppercase;
+    padding: 6px 13px;
+    border: 1px solid var(--line);
+    border-radius: 999px;
+    background: transparent;
+    color: var(--muted);
+    cursor: pointer;
+    transition: color .16s ease, background .16s ease, border-color .16s ease;
+  }
+  .langbar button:hover { color: var(--text); border-color: var(--muted); }
+  .langbar button[aria-pressed="true"] {
+    color: #141019;
+    background: var(--gold);
+    border-color: var(--gold);
+  }
+  .langbar button:focus-visible { outline: 2px solid var(--gold); outline-offset: 2px; }
 </style>
 </head>
 <body>
 <main>
+  <div class="langbar" role="group" aria-label="Language / 语言">
+    <button type="button" data-lang="zh" aria-pressed="true">中文</button>
+    <button type="button" data-lang="en" aria-pressed="false">EN</button>
+  </div>
+
   <header>
     <p class="eyebrow">Winter Concert · 2026</p>
-    <h1>Winter Concert Project<span>冬季音乐会项目</span></h1>
+    <h1>Winter Concert Project<span data-zh="冬季音乐会项目" data-en="Stage production · scene guide">冬季音乐会项目</span></h1>
   </header>
 
   <a class="card" href="./01-plot-site/">
-    <span class="tag">剧情导览</span>
-    <h2>查理和巧克力工厂</h2>
-    <p>冬季音乐会舞台版：五个部分、19 场戏排在一条横向时间线上，每场配连排剧照与说明。中文优先，一键切英文。</p>
-    <span class="go">进入剧情导览 →</span>
+    <span class="tag" data-zh="剧情导览" data-en="Scene guide">剧情导览</span>
+    <h2 data-zh="查理和巧克力工厂" data-en="Charlie and the Chocolate Factory">查理和巧克力工厂</h2>
+    <p data-zh="冬季音乐会舞台版：五个部分、19 场戏排在一条横向时间线上，每场配连排剧照与说明。中文优先，一键切英文。"
+       data-en="The stage production: five parts and nineteen scenes on one horizontal timeline, each with rehearsal stills and a description. English here, Chinese one tap away inside.">冬季音乐会舞台版：五个部分、19 场戏排在一条横向时间线上，每场配连排剧照与说明。中文优先，一键切英文。</p>
+    <span class="go" data-zh="进入剧情导览 →" data-en="Enter the scene guide →">进入剧情导览 →</span>
   </a>
 
   <footer>
-    纯静态页面，全部在浏览器里跑。<br>
-    剧照摄于 2026-12-09 连排 · 制作：十二年级 任昱桥 · 导演 Mr. Matt
+    <span data-zh="剧照摄于 2026-12-09 连排 · 制作：十二年级 任昱桥"
+          data-en="Rehearsal stills, 9 December 2026 · Made by Ree Ren, Grade 12">剧照摄于 2026-12-09 连排 · 制作：十二年级 任昱桥</span>
   </footer>
 </main>
+
+<script>
+(function () {
+  var KEY = "cctf-hub-lang";
+  var nodes = document.querySelectorAll("[data-zh]");
+  var buttons = document.querySelectorAll(".langbar button");
+  var titles = {
+    zh: "Winter Concert Project · 冬季音乐会项目",
+    en: "Winter Concert Project"
+  };
+
+  function setLang(lang) {
+    if (lang !== "en") lang = "zh";
+    Array.prototype.forEach.call(nodes, function (el) {
+      el.textContent = el.getAttribute(lang === "zh" ? "data-zh" : "data-en");
+    });
+    Array.prototype.forEach.call(buttons, function (b) {
+      b.setAttribute("aria-pressed", String(b.getAttribute("data-lang") === lang));
+    });
+    document.documentElement.lang = lang === "zh" ? "zh-CN" : "en";
+    document.title = titles[lang];
+    try { localStorage.setItem(KEY, lang); } catch (e) {}
+  }
+
+  Array.prototype.forEach.call(buttons, function (b) {
+    b.addEventListener("click", function () { setLang(b.getAttribute("data-lang")); });
+  });
+
+  var saved = "zh";
+  try { saved = localStorage.getItem(KEY) || "zh"; } catch (e) {}
+  setLang(saved);
+})();
+</script>
 </body>
 </html>
