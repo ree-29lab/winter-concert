@@ -10,7 +10,7 @@ window.CCTF = {
       "switchTo": "EN",
       "title": "查理和巧克力工厂",
       "titleEn": "Charlie and the Chocolate Factory",
-      "subtitle": "Directed By: Mr. Matt, Chief Planner: Ms. Sierra, Project Teacher: Mr. Adeel",
+      "subtitle": "导演 Mr. Matt · 总策划 Ms. Sierra · 指导老师 Mr. Adeel",
       "heroTag": "Winter Concert · 2026",
       "hintScroll": "",
       "hintPhoto": "",
