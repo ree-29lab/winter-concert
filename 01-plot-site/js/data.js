@@ -10,7 +10,7 @@ window.CCTF = {
       "switchTo": "EN",
       "title": "查理和巧克力工厂",
       "titleEn": "Charlie and the Chocolate Factory",
-      "subtitle": "学校冬季音乐会舞台版 · 五个部分 · 19 场 · 全长约 67 分钟",
+      "subtitle": "导演 Mr. Matt · 音乐 Ms. Allen & Ms. Katie · 舞蹈 Mr. Matt & Mr. Toddy · 总策划 Ms. Sierra",
       "heroTag": "Winter Concert · 2026",
       "hintScroll": "",
       "hintPhoto": "",
@@ -21,14 +21,14 @@ window.CCTF = {
       "captionGeneric": "连排现场",
       "captionGenericEn": "",
       "footerTitle": "查理和巧克力工厂",
-      "footerText": "舞台版演出图文导览 · 五个部分 19 场 · 摄影与制作：十二年级 任昱桥"
+      "footerText": "舞台版演出图文导览 · 摄影与制作：十二年级 任昱桥"
     },
     "en": {
       "langBadge": "EN",
       "switchTo": "中文",
       "title": "Charlie and the Chocolate Factory",
       "titleEn": "Charlie and the Chocolate Factory",
-      "subtitle": "The HC Winter Concert stage production · five parts · 19 scenes · about 67 minutes",
+      "subtitle": "Directed by Mr. Matt · Music: Ms. Allen & Ms. Katie · Dance: Mr. Matt & Mr. Toddy · Chief Planner: Ms. Sierra",
       "heroTag": "Winter Concert · 2026",
       "hintScroll": "",
       "hintPhoto": "",
@@ -39,7 +39,7 @@ window.CCTF = {
       "captionGeneric": "Rehearsal",
       "captionGenericEn": "",
       "footerTitle": "Charlie and the Chocolate Factory",
-      "footerText": "A stage-production companion · 19 scenes · photographed and built by Ree Ren (G12)"
+      "footerText": "A stage-production companion · photographed and built by Ree Ren (G12)"
     }
   },
   "FILM": {

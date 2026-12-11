@@ -553,6 +553,7 @@ button { font-family: inherit; }
   letter-spacing: 0.14em;
   color: rgba(247, 236, 216, 0.38) !important;
 }
+.footer-note:empty { display: none; }
 
 /* =========================================================
    弹窗

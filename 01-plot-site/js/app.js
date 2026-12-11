@@ -90,10 +90,9 @@
       if (FILM.directorEn) credit.push("Directed by " + FILM.directorEn);
       if (FILM.starsEn) credit.push("Starring " + FILM.starsEn);
     }
-    var disclaimer = lang === "zh"
-      ? "剧照摄于 2026-12-09 连排 · 剧本 CCF Official Script V2 · 导演 Mr. Matt · 音乐 Ms. Allen & Ms. Katie · 舞蹈 Mr. Matt & Mr. Toddy · 总策划 Ms. Sierra"
-      : "Rehearsal stills, 9 December 2026 · Script: CCF Official Script V2 · Directed by Mr. Matt · Music: Ms. Allen & Ms. Katie · Dance: Mr. Matt & Mr. Toddy · Chief Planner: Ms. Sierra";
-    $("#footerNote").textContent = credit.concat(disclaimer).join(" · ");
+    /* 原先这里拼「剧照摄于… · 剧本… · 导演…」那行署名，2026-12-10 按王令整行删掉；
+       拼出来是空的就连元素一起藏，免得页脚留一段空白。 */
+    $("#footerNote").textContent = credit.join(" · ");
 
     var links = $("#footerLinks");
     links.innerHTML = "";
